@@ -1,5 +1,5 @@
 Returns information about sticker set by its identifier  
-@set_id Identifier of the sticker set  
+
 Field|Type|Description  
 -----|----|-----------  
-`set_id` | int64|  
+`set_id` | int64 | Identifier of the sticker set    
