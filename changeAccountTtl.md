@@ -1,6 +1,5 @@
-  
 Changes period of inactivity, after which the account of currently logged in user will be automatically deleted  
-@ttl New account TTL  
+
 Field|Type|Description  
 -----|----|-----------  
-`ttl` | accountTtl|  
+`ttl` | accountTtl | New account TTL    

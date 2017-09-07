@@ -1,8 +1,7 @@
 Bots only.  
 Answers a custom query  
-@custom_query_id Identifier of a custom query  
-@data JSON-serialized answer to the query  
+
 Field|Type|Description  
 -----|----|-----------  
-`custom_query_id` | int64 |   
-`data` | string|  
+`custom_query_id` | int64 | Identifier of a custom query     
+`data` | string | JSON-serialized answer to the query    

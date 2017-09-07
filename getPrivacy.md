@@ -1,5 +1,5 @@
 Returns current privacy settings  
-@key Privacy key  
+
 Field|Type|Description  
 -----|----|-----------  
-`key` | PrivacyKey|  
+`key` | PrivacyKey | Privacy key    
