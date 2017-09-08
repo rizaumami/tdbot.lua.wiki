@@ -1,4 +1,13 @@
 Returns current authorization state, offline request  
 
-Field|Type|Description  
------|----|-----------  
+```lua
+getAuthState()
+```
+
+**Response**
+
+```js
+{
+  _ = "authStateOk"
+}
+```
