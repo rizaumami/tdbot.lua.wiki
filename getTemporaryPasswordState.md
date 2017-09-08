@@ -1,4 +1,15 @@
 Returns information about current temporary password  
 
-Field|Type|Description  
------|----|-----------  
+```lua
+getTemporaryPasswordState()
+```
+
+**Response**
+
+```js
+{
+  _ = "temporaryPasswordState",
+  has_password = true,
+  valid_for = 564
+}
+```
