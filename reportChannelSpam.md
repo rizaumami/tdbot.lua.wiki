@@ -5,3 +5,12 @@ Field|Type|Description
 `channel_id` | int32 | Channel identifier  
 `user_id` | int32 | User identifier  
 `message_ids` | vector<int53> | Identifiers of messages sent in the supergroup by the user, the list should be non-empty    
+
+
+## Example
+
+```js
+{
+  _ = "ok"
+}
+```

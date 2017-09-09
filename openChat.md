@@ -5,3 +5,11 @@ For example, in channels all updates are received only for opened chats
 Field|Type|Description  
 -----|----|-----------  
 `chat_id` | int53 | Chat identifier    
+
+## Example
+
+```js
+{
+  _ = "ok"
+}
+```

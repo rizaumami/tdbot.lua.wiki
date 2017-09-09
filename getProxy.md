@@ -5,7 +5,7 @@ Can be called before authorization
 getProxy()
 ```
 
-**Response**
+## Example
 
 ```js
 {

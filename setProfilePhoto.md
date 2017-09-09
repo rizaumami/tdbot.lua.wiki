@@ -6,3 +6,12 @@ If something changes, updateUser will be sent
 Field|Type|Description  
 -----|----|-----------  
 `photo` | InputFile | Profile photo to set. inputFileId and inputFilePersistentId may be unsupported  
+
+
+## Example
+
+```js
+{
+  _ = "ok"
+}
+```

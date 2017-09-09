@@ -10,7 +10,7 @@ Field|Type|Description
 `persistent_file_id` | string | Persistent identifier of the file to get     
 `file_type` | FileType | File type, if known    
 
-**Response**
+## Example
 
 ```js
 {

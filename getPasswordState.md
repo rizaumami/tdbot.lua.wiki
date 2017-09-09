@@ -4,7 +4,7 @@ Returns current state of two-step verification
 getPasswordState()
 ```
 
-**Response**
+## Example
 
 ```js
 {

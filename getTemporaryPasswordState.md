@@ -4,7 +4,7 @@ Returns information about current temporary password
 getTemporaryPasswordState()
 ```
 
-**Response**
+## Example
 
 ```js
 {

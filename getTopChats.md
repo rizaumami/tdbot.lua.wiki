@@ -10,7 +10,7 @@ Field|Type|Description
 `category` | TopChatCategory | Category of chats to return  
 `limit` | int32 | Maximum number of chats to be returned, at most 30    
 
-**Response**
+## Example
 
 ```js
 {

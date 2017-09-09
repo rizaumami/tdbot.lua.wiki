@@ -8,3 +8,11 @@ Field|Type|Description
 `chat_id` | int53 | Chat identifier  
 `user_id` | int32 | Identifier of the user to edit status  
 `status` | ChatMemberStatus | New status of the member in the chat    
+
+## Example
+
+```js
+{
+  _ = "ok"
+}
+```

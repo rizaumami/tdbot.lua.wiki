@@ -5,3 +5,11 @@ Field|Type|Description
 -----|----|-----------  
 `chat_id` | int53 | Chat identifier  
 `is_pinned` | Bool | New value of `is_pinned`  
+
+## Example
+
+```js
+{
+  _ = "ok"
+}
+```

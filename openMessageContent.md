@@ -5,3 +5,11 @@ Field|Type|Description
 -----|----|-----------  
 `chat_id` | int53 | Chat identifier of the message    
 `message_id` | int53 | Identifier of the message with opened content    
+
+## Example
+
+```js
+{
+  _ = "ok"
+}
+```

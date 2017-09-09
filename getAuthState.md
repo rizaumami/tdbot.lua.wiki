@@ -4,7 +4,7 @@ Returns current authorization state, offline request
 getAuthState()
 ```
 
-**Response**
+## Example
 
 ```js
 {

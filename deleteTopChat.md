@@ -5,3 +5,11 @@ Field|Type|Description
 -----|----|-----------  
 `category` | TopChatCategory | Category of frequently used chats    
 `chat_id` | int53 | Chat identifier  
+
+## Example
+
+```js
+{
+  _ = "ok"
+}
+```

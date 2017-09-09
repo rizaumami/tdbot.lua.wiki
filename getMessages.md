@@ -10,7 +10,7 @@ Field|Type|Description
 `chat_id` | int53 | Identifier of the chat, messages belongs to  
 `message_ids` | vector<int53> | Identifiers of the messages to get    
 
-**Response**
+## Example
 
 ```js
 {

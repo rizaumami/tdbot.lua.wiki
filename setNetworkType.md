@@ -6,3 +6,12 @@ Network type is used to check if library can use network at all and for collecti
 Field|Type|Description  
 -----|----|-----------  
 `type` | NetworkType | New network type, defaults to networkTypeNone  
+
+
+## Example
+
+```js
+{
+  _ = "ok"
+}
+```

@@ -6,3 +6,11 @@ Field|Type|Description
 -----|----|-----------  
 `chat_id` | int53 | Chat identifier  
 `message_ids` | vector<int53> | Identifiers of viewed messages  
+
+## Example
+
+```js
+{
+  _ = "ok"
+}
+```

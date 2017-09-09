@@ -9,7 +9,7 @@ Field|Type|Description
 -----|----|-----------  
 `password` | string | Current user password    
 
-**Response**
+## Example
 
 ```js
 {

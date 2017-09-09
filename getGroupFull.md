@@ -8,7 +8,7 @@ Field|Type|Description
 -----|----|-----------  
 `group_id` | int32 | Group identifier    
 
-**Response**
+## Example
 
 ```js
 {

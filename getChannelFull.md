@@ -8,7 +8,7 @@ Field|Type|Description
 -----|----|-----------  
 `channel_id` | int32 | Channel identifier  
 
-**Response**
+## Example
 
 ```js
 {

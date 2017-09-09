@@ -5,3 +5,12 @@ Field|Type|Description
 -----|----|-----------  
 `chat_id` | int53 | Chat identifier  
 `reason` | ChatReportReason | Reason, the chat is reported    
+
+
+## Example
+
+```js
+{
+  _ = "ok"
+}
+```

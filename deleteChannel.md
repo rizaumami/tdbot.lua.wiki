@@ -6,3 +6,12 @@ Channels with more than 1000 members can't be deleted
 Field|Type|Description  
 -----|----|-----------  
 `channel_id` | int32 | Identifier of the channel    
+
+
+## Example
+
+```js
+{
+  _ = "ok"
+}
+```

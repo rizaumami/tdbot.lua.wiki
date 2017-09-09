@@ -4,7 +4,7 @@ Returns current logged in user
 getMe()
 ```
 
-**Response**
+## Example
 
 ```js
 {

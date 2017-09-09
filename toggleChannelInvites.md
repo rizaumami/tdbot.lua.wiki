@@ -6,3 +6,12 @@ Field|Type|Description
 -----|----|-----------  
 `channel_id` | int32 | Identifier of the channel   
 `anyone_can_invite` | Bool | New value of `anyone_can_invite`  
+
+
+## Example
+
+```js
+{
+  _ = "ok"
+}
+```

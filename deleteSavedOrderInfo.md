@@ -1,4 +1,11 @@
 Deletes saved order info  
 
-Field|Type|Description  
------|----|-----------  
+
+
+## Example
+
+```js
+{
+  _ = "ok"
+}
+```
