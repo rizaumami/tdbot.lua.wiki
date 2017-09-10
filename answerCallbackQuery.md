@@ -1,6 +1,10 @@
 Bots only.  
 Sets result of a callback query  
 
+```lua
+answerCallbackQuery(callback_query_id, text, show_alert, url, cache_time)
+```
+
 Field|Type|Description  
 -----|----|-----------  
 `callback_query_id` | int64 | Identifier of the callback query  

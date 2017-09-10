@@ -1,6 +1,10 @@
 Changes user's phone number and sends authentication code to the new user's phone number.  
 Returns authStateWaitCode with information about sent code on success  
 
+```lua
+changePhoneNumber(phone_number, allow_flash_call, is_current_phone_number)
+```
+
 Field|Type|Description  
 -----|----|-----------  
 `phone_number` | string | New user's phone number in any reasonable format  

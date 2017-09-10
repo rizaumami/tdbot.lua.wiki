@@ -1,6 +1,10 @@
 Bots only.  
 Sets result of an inline query  
 
+```lua
+answerInlineQuery(inline_query_id, is_personal, results, cache_time, next_offset, switch_pm_text, switch_pm_parameter)
+```
+
 Field|Type|Description  
 -----|----|-----------  
 `inline_query_id` | int64 | Identifier of the inline query     

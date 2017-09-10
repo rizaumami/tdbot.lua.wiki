@@ -1,5 +1,9 @@
 Bots only.  
-Sets result of a shipping query  
+Sets result of a shipping query.
+
+```lua
+answerShippingQuery(shipping_query_id, shipping_options, error_message)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

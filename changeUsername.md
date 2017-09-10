@@ -1,5 +1,5 @@
 Changes username of logged in user.  
-If something changes, updateUser will be sent  
+If something changes, updateUser will be sent.  
 
 ```lua
 changeUsername(username)

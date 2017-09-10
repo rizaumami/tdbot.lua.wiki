@@ -1,5 +1,9 @@
 Bots only.  
-Sets result of a pre checkout query  
+Sets result of a pre checkout query.
+
+``lua
+answerPreCheckoutQuery(pre_checkout_query_id, error_message)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

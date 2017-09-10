@@ -1,5 +1,9 @@
 Bots only.  
-Answers a custom query  
+Answers a custom query.
+
+```lua
+answerCustomQuery(custom_query_id, data)
+```  
 
 Field|Type|Description  
 -----|----|-----------  
