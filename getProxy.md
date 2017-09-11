@@ -7,8 +7,16 @@ getProxy()
 
 ## Example
 
-```js
-{
-  _ = "proxyEmpty"
-}
-```
+* Returns current set up proxy.  
+  
+  ```lua
+  getProxy()
+  ```
+  
+  Response:
+  
+  ```js
+  {
+    _ = "proxyEmpty"
+  }
+  ```

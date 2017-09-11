@@ -1,4 +1,4 @@
-Returns current state of two-step verification  
+Returns current state of two-step verification.  
 
 ```lua
 getPasswordState()
@@ -6,12 +6,20 @@ getPasswordState()
 
 ## Example
 
-```js
-{
-  _ = "passwordState",
-  has_password = true,
-  has_recovery_email = true,
-  password_hint = "sorry, no hint for you",
-  unconfirmed_recovery_email_pattern = ""
-}
-```
+* Get current state of two-step verification.  
+  
+  ```lua
+  getPasswordState()
+  ```
+  
+  Response:
+  
+  ```js
+  {
+    _ = "passwordState",
+    has_password = true,
+    has_recovery_email = true,
+    password_hint = "sorry, no hint for you",
+    unconfirmed_recovery_email_pattern = ""
+  }
+  ```

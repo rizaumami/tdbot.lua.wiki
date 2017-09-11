@@ -6,10 +6,18 @@ getTemporaryPasswordState()
 
 ## Example
 
-```js
-{
-  _ = "temporaryPasswordState",
-  has_password = true,
-  valid_for = 564
-}
-```
+* Returns information about current temporary password.
+
+  ```lua
+  getTemporaryPasswordState()
+  ```
+  
+  Response:
+  
+  ```js
+  {
+    _ = "temporaryPasswordState",
+    has_password = true,
+    valid_for = 564
+  }
+  ```

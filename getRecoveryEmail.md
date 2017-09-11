@@ -11,9 +11,17 @@ Field|Type|Description
 
 ## Example
 
-```js
-{
-  _ = "recoveryEmail",
-  recovery_email = "pulan@emailprovider.org"
-}
-```
+* Returns set up recovery email.
+  
+  ```lua
+  getRecoveryEmail('veryverysecretpasswd')
+  ```
+  
+  Response:
+  
+  ```js
+  {
+    _ = "recoveryEmail",
+    recovery_email = "pulan@emailprovider.org"
+  }
+  ```
