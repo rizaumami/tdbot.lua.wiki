@@ -1,5 +1,9 @@
 Bots only.  
-Returns game high scores and some part of the score table around of the specified user in the game  
+Returns game high scores and some part of the score table around of the specified user in the game.  
+
+```lua
+getInlineGameHighScores(inline_message_id, user_id)
+```
 
 Field|Type|Description  
 -----|----|-----------  

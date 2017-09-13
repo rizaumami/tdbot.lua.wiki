@@ -1,5 +1,9 @@
 Returns invoice payment form.  
-The method should be called when user presses inlineKeyboardButtonBuy  
+The method should be called when user presses inlineKeyboardButtonBuy.
+
+```lua
+getPaymentForm(chat_id, message_id)
+``  
 
 Field|Type|Description  
 -----|----|-----------  

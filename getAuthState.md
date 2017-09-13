@@ -6,16 +6,16 @@ getAuthState()
 
 ## Example
 
-Request current authorization state.
-
-```lua
-getAuthState()
-```
-
-Response:
-
-```js
-{
-  _ = "authStateOk"
-}
-```
+* Get current authorization state.
+  
+  ```lua
+  getAuthState()
+  ```
+  
+  Response:
+  
+  ```js
+  {
+    _ = "authStateOk"
+  }
+  ```
