@@ -174,7 +174,7 @@
 - getPaymentForm
 - validateOrderInfo
 - sendPaymentForm
-- getPaymentReceipt](https://github.com/rizaumami/tdbot.lua/wiki/getPaymentReceipt)
+- getPaymentReceipt
 - [getSavedOrderInfo](https://github.com/rizaumami/tdbot.lua/wiki/getSavedOrderInfo)
 - [deleteSavedOrderInfo](https://github.com/rizaumami/tdbot.lua/wiki/deleteSavedOrderInfo)
 - [deleteSavedCredentials](https://github.com/rizaumami/tdbot.lua/wiki/deleteSavedCredentials)
