@@ -1,4 +1,8 @@
-Changes notification settings for a given scope  
+Changes notification settings for a given scope.
+
+```lua
+setNotificationSettings(scope, chat_id, mute_for, is_sound, show_preview)
+```  
   
 Field|Type|Description  
 -----|----|-----------  

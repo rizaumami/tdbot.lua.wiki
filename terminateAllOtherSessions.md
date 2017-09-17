@@ -1,9 +1,22 @@
-Terminates all other sessions of logged in user  
+Terminates all other sessions of logged in user.  
   
-## Example
-
-```js
-{
-  _ = "ok"
-}
+```lua
+terminateAllOtherSessions()
 ```
+
+## Example
+  
+  * Terminates all other sessions of logged in user.  
+    
+  ```lua
+  terminateAllOtherSessions()
+  ```
+  
+  Response:
+  
+  ```js
+  {
+    _ = "ok"
+  }
+  ```
+  

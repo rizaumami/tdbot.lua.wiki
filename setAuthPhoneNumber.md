@@ -1,7 +1,11 @@
 Sets user's phone number and sends authentication code to the user.  
-Works only when getAuthState returns authStateWaitPhoneNumber.  
+Works only when `getAuthState` returns `authStateWaitPhoneNumber`.  
 If phone number is not recognized or another error has happened, returns an error.  
-Otherwise returns authStateWaitCode  
+Otherwise returns `authStateWaitCode`.  
+
+```lua
+setAuthPhoneNumber(phone_number, allow_flash_call, is_current_phone_number)
+```
 
 Field|Type|Description  
 -----|----|-----------  

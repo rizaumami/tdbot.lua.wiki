@@ -1,5 +1,9 @@
 Searches for messages in all chats except secret chats.  
-Returns result in reverse chronological order, i.e. in order of decreasing (date, chat_id, message_id)  
+Returns result in reverse chronological order, i.e. in order of decreasing (`date`, `chat_id`, `message_id`).  
+
+```lua
+searchMessages(query, offset_date, offset_chat_id, offset_message_id, limit)
+```
 
 Field|Type|Description  
 -----|----|-----------  

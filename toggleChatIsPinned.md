@@ -1,5 +1,9 @@
 Changes chat pinned state.  
-You can pin up to getOption("pinned_chat_count_max") non-secret chats and the same number of secret chats  
+You can pin up to getOption("pinned_chat_count_max") non-secret chats and the same number of secret chats.
+
+```lua
+toggleChatIsPinned(chat_id, is_pinned)
+```  
   
 Field|Type|Description  
 -----|----|-----------  
@@ -7,9 +11,32 @@ Field|Type|Description
 `is_pinned` | Bool | New value of `is_pinned`  
 
 ## Example
-
-```js
-{
-  _ = "ok"
-}
-```
+  
+  * Pin chat `1234567890`
+   
+  ```lua
+  toggleChatIsPinned(1234567890, 1)
+  ```  
+  
+  Response:
+  
+  ```js
+  {
+    _ = "ok"
+  }
+  ```
+  
+  * Unpin chat `1234567890`
+   
+  ```lua
+  toggleChatIsPinned(1234567890, 0)
+  ```  
+  
+  Response:
+  
+  ```js
+  {
+    _ = "ok"
+  }
+  ```
+  

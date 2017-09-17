@@ -1,6 +1,10 @@
 Searches for messages with given words in the chat.  
 Returns result in reverse chronological order, i.e. in order of decreasing message_id.  
-Doesn't work in secret chats with non-empty query (searchSecretMessages should be used instead) or without enabled message database  
+Doesn't work in secret chats with non-empty query (`searchSecretMessages` should be used instead) or without enabled message database. 
+
+```lua
+searchChatMessages(chat_id, query, sender_user_id, from_message_id, limit)
+``` 
 
 Field|Type|Description  
 -----|----|-----------  

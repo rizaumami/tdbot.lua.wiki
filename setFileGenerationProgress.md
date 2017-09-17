@@ -1,4 +1,8 @@
-Next part of a file was generated  
+Next part of a file was generated.  
+
+```lua
+setFileGenerationProgress(generation_id, size, local_size)
+```
 
 Field|Type|Description  
 -----|----|-----------  

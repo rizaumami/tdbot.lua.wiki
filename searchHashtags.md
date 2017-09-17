@@ -1,4 +1,8 @@
-Searches for recently used hashtags by their prefix  
+Searches for recently used hashtags by their prefix.
+
+```lua
+searchHashtags(prefix, limit)
+```
 
 Field|Type|Description  
 -----|----|-----------  

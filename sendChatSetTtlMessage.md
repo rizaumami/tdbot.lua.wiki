@@ -1,4 +1,8 @@
-Changes current ttl setting in a secret chat and sends corresponding message  
+Changes current ttl setting in a secret chat and sends corresponding message.  
+
+```lua
+sendChatSetTtlMessage(chat_id, ttl)
+```
 
 Field|Type|Description  
 -----|----|-----------  

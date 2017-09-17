@@ -1,5 +1,9 @@
 Searches for call messages.  
-Returns result in reverse chronological order, i.e. in order of decreasing message_id  
+Returns result in reverse chronological order, i.e. in order of decreasing `message_id`. 
+
+```lua
+searchCallMessages(from_message_id, lim, only_missed)
+``` 
 
 Field|Type|Description  
 -----|----|-----------  

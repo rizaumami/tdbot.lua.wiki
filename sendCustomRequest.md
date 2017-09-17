@@ -1,5 +1,9 @@
 Bots only.  
-Sends custom request  
+Sends custom request.
+
+```lua
+sendCustomRequest(method, parameters)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

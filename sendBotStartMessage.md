@@ -1,7 +1,11 @@
 Invites bot to a chat (if it is not in the chat) and send /start to it.  
 Bot can't be invited to a private chat other than chat with the bot.  
 Bots can't be invited to broadcast channel chats and secret chats.  
-Returns sent message  
+Returns sent message.  
+
+```lua
+sendBotStartMessage(botuser_id, chat_id, parameter)
+```
 
 Field|Type|Description  
 -----|----|-----------  

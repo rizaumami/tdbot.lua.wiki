@@ -1,4 +1,8 @@
-Searches for specified query in the first name, last name and username of the known user contacts  
+Searches for specified query in the first name, last name and username of the known user contacts.
+
+```lua
+searchContacts(query, limit)
+```
 
 Field|Type|Description  
 -----|----|-----------  

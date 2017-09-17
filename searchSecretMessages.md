@@ -1,5 +1,9 @@
 Searches for messages in secret chats.  
-Returns result in reverse chronological order  
+Returns result in reverse chronological order.
+
+```lua
+searchSecretMessages(chat_id, query, from_search_id, limit, filter)
+```
 
 Field|Type|Description  
 -----|----|-----------  

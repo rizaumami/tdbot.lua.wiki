@@ -1,4 +1,8 @@
-Searches sticker set by its short name  
+Searches sticker set by its short name.  
+
+```lua
+searchStickerSet(name)
+```
 
 Field|Type|Description  
 -----|----|-----------  

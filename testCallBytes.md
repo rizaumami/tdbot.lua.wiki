@@ -1,5 +1,5 @@
 Test request.  
-Returns back received bytes  
+Returns back received bytes.  
   
 Field|Type|Description  
 -----|----|-----------  

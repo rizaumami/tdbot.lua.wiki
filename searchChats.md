@@ -1,5 +1,9 @@
 Searches for specified query in the title and username of known chats, offline request.  
-Returns chats in the order of them in the chat list  
+Returns chats in the order of them in the chat list.
+
+```lua
+searchChats(query, limit)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

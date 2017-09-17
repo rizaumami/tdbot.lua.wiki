@@ -1,5 +1,9 @@
 Bots only.    
-Updates game score of the specified user in the game  
+Updates game score of the specified user in the game.  
+
+```lua
+setGameScore(chat_id, message_id, edit_message, user_id, score, force)
+```
   
 Field|Type|Description  
 -----|----|-----------  

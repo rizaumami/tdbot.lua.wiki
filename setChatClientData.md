@@ -1,4 +1,8 @@
-Changes client data associated with a chat  
+Changes client data associated with a chat.
+
+```lua
+setChatClientData(chat_id, client_data)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

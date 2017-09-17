@@ -1,4 +1,4 @@
-Validates order information provided by the user and returns available shipping options for flexible invoice  
+Validates order information provided by the user and returns available shipping options for flexible invoice.  
   
 Field|Type|Description  
 -----|----|-----------  

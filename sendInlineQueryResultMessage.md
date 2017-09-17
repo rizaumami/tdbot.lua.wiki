@@ -1,6 +1,10 @@
 Sends result of the inline query as a message.  
 Returns sent message.  
-Always clears chat draft message  
+Always clears chat draft message.  
+
+```lua
+sendInlineQueryResultMessage(chat_id, reply_to_message_id, disable_notification, from_background, query_id, result_id)
+```
 
 Field|Type|Description  
 -----|----|-----------  

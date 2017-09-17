@@ -1,6 +1,10 @@
 Bots only.  
 Uploads a png image with a sticker.  
-Returns uploaded file  
+Returns uploaded file.
+
+```lua
+uploadStickerFile(user_id, png_sticker)
+```  
   
 Field|Type|Description  
 -----|----|-----------  

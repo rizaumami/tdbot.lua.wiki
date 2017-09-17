@@ -1,5 +1,9 @@
 Bots only.  
-Informs server about number of pending bot updates if they aren't processed for a long time  
+Informs server about number of pending bot updates if they aren't processed for a long time.
+
+```lua  
+setBotUpdatesStatus(pending_update_count, error_message)
+```
 
 Field|Type|Description  
 -----|----|-----------  

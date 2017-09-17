@@ -1,4 +1,8 @@
-Sends notification about user activity in a chat  
+Sends notification about user activity in a chat.  
+
+```lua
+sendChatAction(chat_id, action, upload_progress)
+```
 
 Field|Type|Description  
 -----|----|-----------  
