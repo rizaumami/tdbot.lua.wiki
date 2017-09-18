@@ -1,4 +1,8 @@
-Removes a sticker from the list of recently used stickers  
+Removes a sticker from the list of recently used stickers.
+
+```lua
+deleteRecentSticker(is_attached, sticker)
+```
 
 Field|Type|Description  
 -----|----|-----------  

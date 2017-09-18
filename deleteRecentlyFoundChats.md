@@ -1,12 +1,21 @@
-Clears list of recently found chats  
+Clears list of recently found chats.
 
-Field|Type|Description  
------|----|-----------  
+```lua
+deleteRecentlyFoundChats()
+```  
 
 ## Example
-
-```js
-{
-  _ = "ok"
-}
-```
+  
+  * Clears list of recently found chats.
+  
+  ```lua
+  deleteRecentlyFoundChats()
+  ```  
+  
+  Response:
+  
+  ```js
+  {
+    _ = "ok"
+  }
+  ```

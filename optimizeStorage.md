@@ -1,5 +1,9 @@
 Optimizes storage usage, i.e. deletes some files and return new storage usage statistics.  
-Secret thumbnails can't be deleted  
+Secret thumbnails can't be deleted.
+
+```lua
+optimizeStorage(size, ttl, count, immunity_delay, file_types, chat_ids, exclude_chat_ids, chat_limit)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

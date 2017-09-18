@@ -1,4 +1,8 @@
-Sends call debug information  
+Sends call debug information.
+
+```lua
+debugCall(call_id, debug)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

@@ -1,11 +1,21 @@
-Deletes saved order info  
+Deletes saved order info.
 
-
+```lua
+deleteSavedOrderInfo()
+```  
 
 ## Example
-
-```js
-{
-  _ = "ok"
-}
-```
+  
+  * Deletes saved order info.
+  
+  ```lua
+  deleteSavedOrderInfo()
+  ```  
+  
+  Response:
+  
+  ```js
+  {
+    _ = "ok"
+  }
+  ```  

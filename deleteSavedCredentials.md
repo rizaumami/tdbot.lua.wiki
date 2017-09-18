@@ -1,11 +1,21 @@
-Deletes saved credentials for all payments provider bots  
+Deletes saved credentials for all payments provider bots.
 
-
+```lua
+deleteSavedCredentials()
+```  
 
 ## Example
-
-```js
-{
-  _ = "ok"
-}
-```
+  
+  * Deletes saved credentials for all payments provider bots.
+  
+  ```lua
+  deleteSavedCredentials()
+  ```  
+  
+  Response:
+  
+  ```js
+  {
+    _ = "ok"
+  }
+  ```

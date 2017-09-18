@@ -1,5 +1,9 @@
 Handles DC_UPDATE push service notification.  
-Can be called before authorization  
+Can be called before authorization.
+
+```lua
+processDcUpdate(dc, addr)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

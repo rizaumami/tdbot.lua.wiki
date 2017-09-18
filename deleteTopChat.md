@@ -1,5 +1,9 @@
 Delete a chat from a list of frequently used chats.  
-Supported only if chat info database is enabled  
+Supported only if chat info database is enabled.
+
+```lua
+deleteTopChat(category, chat_id)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

@@ -1,4 +1,8 @@
-Discards a call  
+Discards a call.
+
+```lua
+discardCall(call_id, is_disconnected, duration, connection_id)
+```
 
 Field|Type|Description  
 -----|----|-----------  

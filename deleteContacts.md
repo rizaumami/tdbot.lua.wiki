@@ -1,4 +1,8 @@
-Deletes users from contacts list  
+Deletes users from contacts list.
+
+```lua
+deleteContacts(user_ids)  
+```
 
 Field|Type|Description  
 -----|----|-----------  
