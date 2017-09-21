@@ -1,4 +1,4 @@
-Returns current logged in user  
+Returns current logged in user.  
 
 ```lua
 getMe()
@@ -6,7 +6,7 @@ getMe()
 
 ## Example
 
-* Returns current logged in user  
+* Returns current logged in user.  
 
   ```lua
   getMe()

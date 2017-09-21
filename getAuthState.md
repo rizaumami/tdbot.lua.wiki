@@ -1,4 +1,4 @@
-Returns current authorization state, offline request  
+Returns current authorization state, offline request.  
 
 ```lua
 getAuthState()

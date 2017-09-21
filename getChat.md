@@ -1,4 +1,4 @@
-Returns information about a chat by its identifier, offline request if current user is not a bot  
+Returns information about a chat by its identifier, offline request if current user is not a bot.  
 
 ```lua
 getChat(chat_id)

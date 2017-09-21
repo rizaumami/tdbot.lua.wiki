@@ -1,4 +1,4 @@
-Returns information about a user by its identifier, offline request if current user is not a bot  
+Returns information about a user by its identifier, offline request if current user is not a bot.  
 
 ```lua
 getUser(user_id)
@@ -10,7 +10,7 @@ Field|Type|Description
 
 ## Example
 
-* Returns information about `24904272`.
+* Get information about `24904272`.
 
   ```lua
   getUser(24904272)

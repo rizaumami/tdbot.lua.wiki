@@ -1,4 +1,4 @@
-Returns information about a channel by its identifier, offline request if current user is not a bot  
+Returns information about a channel by its identifier, offline request if current user is not a bot.  
 
 ```lua
 getChannel(channel_id)

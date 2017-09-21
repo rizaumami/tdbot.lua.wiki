@@ -1,4 +1,4 @@
-Returns information about a message  
+Returns information about a message.  
 
 ```lua
 getMessage(chat_id, message_id)
@@ -11,7 +11,7 @@ Field|Type|Description
 
 ## Example
 
-* Returns information about message `13566476288` in chat `-1001096508210`.
+* Get information about message `13566476288` in chat `-1001096508210`.
   
   ```lua
   getMessage(-13566476288, 13566476288)

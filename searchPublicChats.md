@@ -11,3 +11,24 @@ searchPublicChat(username_prefix)
 Field|Type|Description  
 -----|----|-----------  
 `username_prefix` | string | Prefix of the username to search    
+
+## Example
+  
+  * Searches public chats prefix by username "pegel". 
+  
+  ```lua
+  searchPublicChat('pegel')
+  ```
+  
+  Response:
+  
+  ```js
+  {
+    _ = "chats",
+    chat_ids = {
+      112350641,
+      383115544,
+      [0] = 98067533
+    }
+  }
+  ```

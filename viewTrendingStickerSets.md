@@ -19,5 +19,7 @@ Field|Type|Description
   Response:
   
   ```js
-  ```
-  
+  {
+    _ = "ok"
+  }
+  ```  

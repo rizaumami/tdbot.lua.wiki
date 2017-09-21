@@ -1,5 +1,5 @@
 Returns information about messages.  
-If message is not found, returns null on the corresponding position of the result  
+If message is not found, returns null on the corresponding position of the result.  
 
 ```lua
 getMessages(chat_id, message_ids)
