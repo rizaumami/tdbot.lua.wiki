@@ -15,11 +15,55 @@ Field|Type|Description
 `reply_markup` | ReplyMarkup | Bots only. Markup for replying to message
 
 ## Example
-
-```lua
-```
-
-Response:
-
-```js
-```
+  
+  * Send message with a game `Math Battle` from bot id `166035794` to chat `1234567890`.
+  
+  ```lua
+  sendGame(1234567890, 0, 166035794, 'MathBattle')
+  ```
+  
+  Response:
+  
+  ```js
+  {
+    _ = "message",
+    author_signature = "",
+    can_be_deleted_for_everyone = true,
+    can_be_deleted_only_for_self = false,
+    can_be_edited = false,
+    can_be_forwarded = true,
+    chat_id = "1234567890",
+    contains_unread_mention = false,
+    content = {
+      _ = "messageGame",
+      game = {
+        _ = "game",
+        description = "",
+        id = 0,
+        photo = {
+          _ = "photo",
+          has_stickers = false,
+          id = 0,
+          sizes = {}
+        },
+        short_name = "MathBattle",
+        text = "",
+        text_entities = {},
+        title = ""
+      }
+    },
+    date = 1506258552,
+    edit_date = 0,
+    id = 192937993,
+    is_post = false,
+    reply_to_message_id = 0,
+    send_state = {
+      _ = "messageIsBeingSent"
+    },
+    sender_user_id = 339592328,
+    ttl = 0,
+    ttl_expires_in = 0,
+    via_bot_user_id = 166035794,
+    views = 0
+  }
+  ```

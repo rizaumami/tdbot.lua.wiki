@@ -15,11 +15,46 @@ Field|Type|Description
 `reply_markup` | ReplyMarkup | Bots only. Markup for replying to message
 
 ## Example
-
-```lua
-```
-
-Response:
-
-```js
-```
+  
+  * Send message with location latitude `-7.88393` and longitude `112.524` to chat `1234567890`.
+  
+  ```lua
+  sendLocation(1234567890, 0, -7.88393, 112.524)
+  ```
+  
+  Response:
+  
+  ```js
+  {
+    _ = "message",
+    author_signature = "",
+    can_be_deleted_for_everyone = true,
+    can_be_deleted_only_for_self = false,
+    can_be_edited = false,
+    can_be_forwarded = true,
+    chat_id = "1234567890",
+    contains_unread_mention = false,
+    content = {
+      _ = "messageLocation",
+      location = {
+        _ = "location",
+        latitude = -7.88393,
+        longitude = 112.524
+      }
+    },
+    date = 1506257837,
+    edit_date = 0,
+    id = 188743689,
+    is_post = false,
+    reply_to_message_id = 0,
+    send_state = {
+      _ = "messageIsBeingSent"
+    },
+    sender_user_id = 339592328,
+    ttl = 0,
+    ttl_expires_in = 0,
+    via_bot_user_id = 0,
+    views = 0
+  }
+  ```
+  
