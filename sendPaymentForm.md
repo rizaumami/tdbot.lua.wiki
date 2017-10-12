@@ -1,4 +1,8 @@
-Sends filled payment form to the bot for the final verification  
+Sends filled payment form to the bot for the final verification.
+
+```lua
+sendPaymentForm(chat_id, message_id, order_info_id, shipping_option_id, credentials, input_credentials)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

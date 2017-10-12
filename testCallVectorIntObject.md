@@ -1,5 +1,5 @@
 Test request.  
-Returns back received vector of objects containing a number  
+Returns back received vector of objects containing a number.  
   
 Field|Type|Description  
 -----|----|-----------  

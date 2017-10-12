@@ -1,4 +1,8 @@
-Sends call rating  
+Sends call rating.
+
+```lua
+rateCall(call_id, rating, comment)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

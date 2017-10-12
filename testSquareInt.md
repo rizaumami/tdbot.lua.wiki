@@ -1,5 +1,5 @@
 Test request.  
-Returns squared received number  
+Returns squared received number.  
   
 Field|Type|Description  
 -----|----|-----------  

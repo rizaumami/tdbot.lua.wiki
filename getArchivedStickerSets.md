@@ -1,4 +1,8 @@
-Returns list of archived sticker sets  
+Returns list of archived sticker sets.
+
+```lua
+getArchivedStickerSets(is_masks, offset_sticker_set_id, limit)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

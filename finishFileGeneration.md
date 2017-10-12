@@ -1,4 +1,8 @@
-Finishes file generation  
+Finishes file generation.
+
+```lua
+finishFileGeneration(generation_id)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

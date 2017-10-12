@@ -1,6 +1,10 @@
 Edits message content caption.  
 Non-bots can edit message in a limited period of time.  
-Returns edited message after edit is complete server side  
+Returns edited message after edit is complete server side.
+
+```lua
+editMessageCaption(chat_id, message_id, reply_markup, caption)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

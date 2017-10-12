@@ -1,5 +1,9 @@
 Bots only.  
-Edits text of an inline text or game message sent via bot  
+Edits text of an inline text or game message sent via bot.
+
+```lua
+editInlineMessageText(inline_message_id, reply_markup, input_message_content)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

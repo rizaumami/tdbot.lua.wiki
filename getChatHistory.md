@@ -1,7 +1,11 @@
 Returns messages in a chat.  
 Automatically calls openChat.  
 Returns result in reverse chronological order, i.e. in order of decreasing message.message_id.  
-Offline request if only_local is true  
+Offline request if `only_local` is true.
+
+```lua
+getChatHistory(chat_id, from_message_id, offset, limit, only_local)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

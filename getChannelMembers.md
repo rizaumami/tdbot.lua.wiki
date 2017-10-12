@@ -1,6 +1,10 @@
 Returns information about channel members or banned users.  
 Can be used only if channel_full->can_get_members == true.  
-Administrator privileges may be additionally needed for some filters  
+Administrator privileges may be additionally needed for some filters.
+
+```lua
+getChannelMembers(channel_id, offset, limit, member_filter, search_query)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

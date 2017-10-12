@@ -1,5 +1,9 @@
 Bots only.  
-Edits caption of an inline message content sent via bot  
+Edits caption of an inline message content sent via bot.
+
+```lua
+editInlineMessageCaption(inline_message_id, reply_markup, caption)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

@@ -1,6 +1,6 @@
 User contact message.
 
-```
+```lua
 sendContact(chat_id, reply_to_message_id, phone_number, first_name, last_name, user_id, disable_notification, from_background, reply_markup)
 ```
 

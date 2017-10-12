@@ -1,6 +1,10 @@
 Edits text of text or game message.  
 Non-bots can edit message in a limited period of time.  
-Returns edited message after edit is complete server side  
+Returns edited message after edit is complete server side.
+
+```lua
+editMessageText(chat_id, message_id, reply_markup, text, disable_web_page_preview, clear_draft, entity, text_parse_mode)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

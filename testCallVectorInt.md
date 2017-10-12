@@ -1,5 +1,5 @@
 Test request.  
-Returns back received vector of numbers  
+Returns back received vector of numbers.  
   
 Field|Type|Description  
 -----|----|-----------  

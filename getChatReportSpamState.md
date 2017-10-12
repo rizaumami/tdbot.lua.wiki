@@ -1,4 +1,8 @@
-Returns current chat report spam state  
+Returns current chat report spam state.
+
+```lua
+getChatReportSpamState(chat_id)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

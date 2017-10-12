@@ -1,6 +1,10 @@
 Returns list of service actions taken by chat members and administrators in the last 48 hours, available only in channels.  
 Requires administrator rights.  
-Returns result in reverse chronological order, i.e. in order of decreasing event_id  
+Returns result in reverse chronological order, i.e. in order of decreasing `event_id`.
+
+```lua
+etChatEventLog(chat_id, search_query, from_event_id, limit, user_ids, message_edits, message_deletions, message_pins, member_joins, member_leaves, member_invites, member_promotions, member_restrictions, info_changes, setting_changes)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

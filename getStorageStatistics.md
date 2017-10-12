@@ -1,4 +1,8 @@
-Returns storage usage statistics  
+Returns storage usage statistics. 
+
+```lua
+getStorageStatistics(chat_limit)
+``` 
 
 Field|Type|Description  
 -----|----|-----------  

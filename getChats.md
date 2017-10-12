@@ -1,5 +1,9 @@
 Returns list of chats in the right order, chats are sorted by (order, chat_id) in decreasing order.  
-For example, to get list of chats from the beginning, the offset_order should be equal 2^63 - 1  
+For example, to get list of chats from the beginning, the offset_order should be equal 2^63 - 1.
+
+```lua
+getChats(offset_order, offset_chat_id, limit)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

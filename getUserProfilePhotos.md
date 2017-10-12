@@ -1,5 +1,9 @@
 Returns profile photos of the user.  
-Result of this query may be outdated: some photos may be already deleted  
+Result of this query may be outdated: some photos may be already deleted.
+
+```lua
+getUserProfilePhotos(user_id, offset, limit)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

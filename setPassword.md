@@ -1,6 +1,10 @@
 Changes user password.    
 If new recovery email is specified, then error EMAIL_UNCONFIRMED is returned and password change will not be applied until email confirmation.    
-Application should call getPasswordState from time to time to check if email is already confirmed  
+Application should call getPasswordState from time to time to check if email is already confirmed.
+
+```lua
+setPassword(old_password, new_password, new_hint, set_recovery_email, new_recovery_email)
+```  
   
 Field|Type|Description  
 -----|----|-----------  

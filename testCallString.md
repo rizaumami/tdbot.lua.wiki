@@ -1,5 +1,5 @@
 Test request.  
-Returns back received string  
+Returns back received string.  
   
 Field|Type|Description  
 -----|----|-----------  

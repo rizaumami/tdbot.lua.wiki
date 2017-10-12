@@ -1,6 +1,10 @@
 Sends inline query to a bot and returns its results.  
 Returns error with code 502 if bot fails to answer the query before query timeout expires.  
-Unavailable for bots  
+Unavailable for bots.
+
+```lua
+getInlineQueryResults(bot_user_id, chat_id, latitude, longitude, query, offset)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

@@ -1,4 +1,8 @@
-Returns list of recently used stickers  
+Returns list of recently used stickers.
+
+```lua
+getRecentStickers(is_attached)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

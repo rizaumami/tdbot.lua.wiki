@@ -1,6 +1,10 @@
 Bots only.  
 Changes position of a sticker in the set it belongs to.  
-Sticker set should be created by the bot  
+Sticker set should be created by the bot.
+
+```lua
+setStickerPositionInSet(sticker, position)
+```  
   
 Field|Type|Description  
 -----|----|-----------  

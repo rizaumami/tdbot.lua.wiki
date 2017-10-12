@@ -1,4 +1,8 @@
-Registers current used device for receiving push notifications  
+Registers current used device for receiving push notifications.
+
+```lua
+registerDevice(device_token, token)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

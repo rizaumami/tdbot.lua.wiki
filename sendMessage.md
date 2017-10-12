@@ -1,5 +1,9 @@
 Sends a message.  
-Returns sent message  
+Returns sent message.
+
+```lua
+sendMessage(chat_id, reply_to_message_id, InputMessageContent, disable_notification, from_background, reply_markup)
+```  
 
 Field|Type|Description  
 -----|----|-----------  

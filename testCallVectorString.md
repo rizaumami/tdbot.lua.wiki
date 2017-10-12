@@ -1,5 +1,5 @@
 Test request.  
-Returns back received vector of strings  
+Returns back received vector of strings.  
   
 Field|Type|Description  
 -----|----|-----------  

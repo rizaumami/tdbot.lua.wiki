@@ -1,6 +1,10 @@
 Bots only.  
 Edits message reply markup.  
-Returns edited message after edit is complete server side  
+Returns edited message after edit is complete server side.
+
+```lua
+editMessageReplyMarkup(chat_id, message_id, reply_markup)
+```  
 
 Field|Type|Description  
 -----|----|-----------  
