@@ -1,4 +1,4 @@
-Returns current logged in user.  
+Returns the current user.
 
 ```lua
 getMe()
@@ -6,7 +6,7 @@ getMe()
 
 ## Example
 
-* Returns current logged in user.  
+* Returns the current user.
 
   ```lua
   getMe()
@@ -16,53 +16,77 @@ getMe()
   
   ```js
   {
-    _ = "user",
+    ["@type"] = "user",
     first_name = "Mentari",
-    foreign_link = {
-      _ = "linkStateKnowsPhoneNumber"
-    },
     have_access = true,
     id = 24904272,
+    incoming_link = {
+      ["@type"] = "linkStateKnowsPhoneNumber"
+    },
     is_verified = false,
     language_code = "",
     last_name = "",
-    my_link = {
-      _ = "linkStateKnowsPhoneNumber"
+    outgoing_link = {
+      ["@type"] = "linkStateKnowsPhoneNumber"
     },
-    phone_number = "1234567890",
+    phone_number = "621234567890",
     profile_photo = {
-      _ = "profilePhoto",
+      ["@type"] = "profilePhoto",
       big = {
-        _ = "file",
-        id = 174,
-        is_being_downloaded = false,
-        is_being_uploaded = false,
-        local_size = 0,
-        path = "",
-        persistent_id = "AQADBQADzacxG1ACfAEACLIXHSwABDkQ5rMLq76zojAAAgI",
-        remote_size = 0,
+        ["@type"] = "file",
+        expected_size = 0,
+        id = 2,
+        ["local"] = {
+          ["@type"] = "localFile",
+          can_be_deleted = false,
+          can_be_downloaded = true,
+          downloaded_prefix_size = 0,
+          downloaded_size = 0,
+          is_downloading_active = false,
+          is_downloading_completed = false,
+          path = ""
+        },
+        remote = {
+          ["@type"] = "remoteFile",
+          id = "AQADBQADzacxG1ACfAEACLIXHSwABDkQ5rMLq76zojAAAgI",
+          is_uploading_active = false,
+          is_uploading_completed = true,
+          uploaded_size = 0
+        },
         size = 0
       },
-      id = "106963034226927565",
+      id = "106963012346927565",
       small = {
-        _ = "file",
-        id = 173,
-        is_being_downloaded = false,
-        is_being_uploaded = false,
-        local_size = 0,
-        path = "",
-        persistent_id = "AQADBQADzacxG1ACfAEACLIXHSwABGJb2dSNxephoDAAAgI",
-        remote_size = 0,
+        ["@type"] = "file",
+        expected_size = 0,
+        id = 1,
+        ["local"] = {
+          ["@type"] = "localFile",
+          can_be_deleted = false,
+          can_be_downloaded = true,
+          downloaded_prefix_size = 0,
+          downloaded_size = 0,
+          is_downloading_active = false,
+          is_downloading_completed = false,
+          path = ""
+        },
+        remote = {
+          ["@type"] = "remoteFile",
+          id = "AQADBQADzacxG1ACfAEACLIXHSwABGJb2dSNxephoDAAAgI",
+          is_uploading_active = false,
+          is_uploading_completed = true,
+          uploaded_size = 0
+        },
         size = 0
       }
     },
     restriction_reason = "",
     status = {
-      _ = "userStatusOnline",
-      expires = 1504141819
+      ["@type"] = "userStatusOnline",
+      expires = 1527621976
     },
     type = {
-      _ = "userTypeGeneral"
+      ["@type"] = "userTypeRegular"
     },
     username = "kuncen"
   }
