@@ -16,7 +16,7 @@ getPasswordState()
   
   ```js
   {
-    _ = "passwordState",
+    ["@type"] = "passwordState",
     has_password = true,
     has_recovery_email = true,
     password_hint = "sorry, no hint for you",
