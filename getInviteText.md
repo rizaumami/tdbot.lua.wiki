@@ -1,4 +1,4 @@
-Returns invite text for invitation of new users  
+Returns the default text for invitation messages to be used as a placeholder when the current user invites friends to Telegram. 
 
 ```lua
 getInviteText()
@@ -16,8 +16,8 @@ getInviteText()
   
   ```js
   {
-    _ = "text",
-    text = "Hey, let's switch to Telegram:\nhttps://telegram.org/dl"
-  }
+    ["@type"] = "text",
+    text = "https://telegram.org/dl"
+  }  
   ```
   
