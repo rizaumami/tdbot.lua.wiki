@@ -1,5 +1,5 @@
-Chat is closed by the user.  
-Many useful activities depends on chat being opened or closed.  
+This method should be called if the chat is closed by the user.  
+Many useful activities depend on the chat being opened or closed.
 
 ```lua
 closeChat(chat_id)
@@ -11,16 +11,16 @@ Field|Type|Description
 
 ## Example
 
-Chat `1234567890` is closed by the user.  
+* Chat `1234567890` is closed by the user.  
 
-```lua
-closeChat(1234567890)
-```
+  ```lua
+  closeChat(1234567890)
+  ```
 
-Response:
+  Response:
 
-```js
-{
-  _ = "ok"
-}
-```
+  ```js
+  {
+    ["@type"] = "ok"
+  }  
+  ```
