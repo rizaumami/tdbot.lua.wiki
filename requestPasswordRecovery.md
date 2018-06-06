@@ -1,8 +1,22 @@
-Requests to send password recovery code to email.
+Requests to send a password recovery code to an email address that was previously set up.
 
 ```lua
 requestPasswordRecovery()
 ```  
 
-Field|Type|Description  
------|----|-----------  
+## Example
+
+* Requests to send a password recovery code to an email address that was previously set up.
+
+  ```lua
+  requestPasswordRecovery()
+  ```
+
+  Response:
+
+  ```js
+  {
+    ["@type"] = "passwordRecoveryInfo",
+    recovery_email_address_pattern = "an******a@email.com"
+  }
+  ```
