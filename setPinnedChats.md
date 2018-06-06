@@ -1,4 +1,4 @@
-Changes list or order of pinned chats.  
+Changes the order of pinned chats.
 
 ```lua
 setPinnedChats(chat_ids)
@@ -6,7 +6,7 @@ setPinnedChats(chat_ids)
 
 Field|Type|Description  
 -----|----|-----------  
-`chat_ids` | vector<int53> | New list of pinned chats  
+`chat_ids` | vector&lt;int53> | The new list of pinned chats
 
 ## Example
   
@@ -20,7 +20,7 @@ Field|Type|Description
   
   ```js
   {
-    _ = "ok"
-  }
+    ["@type"] = "ok"
+  }  
   ```
   
