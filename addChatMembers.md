@@ -25,6 +25,6 @@ Response:
 
 ```js
 {
-  _ = "ok"
+  ["@type"] = "ok"
 }
 ```

@@ -1,7 +1,7 @@
 Creates new call.
 
 ```lua
-callProtocol(user_id, udp_p2p, udp_reflector, min_layer, max_layer)
+createCall(user_id, udp_p2p, udp_reflector, min_layer, max_layer)
 ```  
 
 Field|Type|Description  
@@ -11,5 +11,20 @@ Field|Type|Description
 `udp_reflector` | Bool | True, if connection through UDP reflectors are supported
 `min_layer` | int32 | Minimum supported layer, use 65
 `max_layer` | int32 | Maximum supported layer, use 65
-function tdbot.createCall(userid, udpp2p, udpreflector, minlayer, maxlayer, callback, data)
-callProtocol udp_p2p:Bool udp_reflector:Bool min_layer:int32 max_layer:int32 = CallProtocol;
+
+## Example
+
+* Creates new call to `133780085`.
+
+  ```lua
+  createCall(133780085)
+  ```
+  
+  Response:
+  
+  ```js
+  {
+    _ = "callId",
+    id = 1
+  }
+  ```
