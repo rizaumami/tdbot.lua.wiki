@@ -1,4 +1,4 @@
-Returns information about current temporary password  
+Returns information about current temporary password. 
 
 ```lua
 getTemporaryPasswordState()
@@ -16,8 +16,8 @@ getTemporaryPasswordState()
   
   ```js
   {
-    _ = "temporaryPasswordState",
+    ["@type"] = "temporaryPasswordState",
     has_password = true,
-    valid_for = 564
+    valid_for = 52
   }
   ```
