@@ -1,4 +1,4 @@
-Returns current state of two-step verification.  
+Returns the current state of 2-step verification.
 
 ```lua
 getPasswordState()
@@ -6,7 +6,7 @@ getPasswordState()
 
 ## Example
 
-* Get current state of two-step verification.  
+* Get the current state of two-step verification.  
   
   ```lua
   getPasswordState()
@@ -18,8 +18,8 @@ getPasswordState()
   {
     ["@type"] = "passwordState",
     has_password = true,
-    has_recovery_email = true,
+    has_recovery_email_address = true,
     password_hint = "sorry, no hint for you",
-    unconfirmed_recovery_email_pattern = ""
+    unconfirmed_recovery_email_address_pattern = ""
   }
   ```
