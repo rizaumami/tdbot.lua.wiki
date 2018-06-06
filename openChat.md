@@ -1,6 +1,5 @@
-Chat is opened by the user.  
-Many useful activities depends on chat being opened or closed.  
-For example, in channels all updates are received only for opened chats.
+This method should be called if the chat is opened by the user.  
+Many useful activities depend on the chat being opened or closed (e.g., in supergroups and channels all updates are received only for opened chats).
 
 ```lua
 openChat(chat_id)
@@ -22,7 +21,7 @@ Field|Type|Description
   
   ```js
   {
-    _ = "ok"
-  }
+    ["@type"] = "ok"
+  }  
   ```
   
