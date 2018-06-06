@@ -1,7 +1,8 @@
-Returns information about a secret chat by its identifier, offline request  
+Returns information about a secret chat by its identifier.  
+This is an offline request.
 
 ```lua
-getSecretChat(secretchat_id)
+getSecretChat(secret_chat_id)
 ```
 
 Field|Type|Description  
@@ -20,13 +21,15 @@ Field|Type|Description
   
   ```js
   {
-    _ = "secretChat",
+    ["@type"] = "secretChat",
     id = 697402367,
     is_outbound = true,
-    key_hash = "mDU6666UTKCI2LaVGb64dWPY/L/aONErDXh82e9jOpdiu5/Z",
-    layer = 66,
-    state = 1,
+    key_hash = "MaemNasi+t8v9kQLvka0sFMO615eQCJZ68y4UFy8Rmayo5wF",
+    layer = 73,
+    state = {
+      ["@type"] = "secretChatStateReady"
+    },
     ttl = 0,
-    user_id = 371233995
-  }
+    user_id = 123456789
+  }  
   ```
