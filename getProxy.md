@@ -1,5 +1,5 @@
-Returns current set up proxy.  
-Can be called before authorization.  
+Returns the proxy that is currently set up.  
+Can be called before authorization.
 
 ```lua
 getProxy()
@@ -7,7 +7,7 @@ getProxy()
 
 ## Example
 
-* Returns current set up proxy.  
+* Returns the proxy that is currently set up.  
   
   ```lua
   getProxy()
@@ -17,6 +17,6 @@ getProxy()
   
   ```js
   {
-    _ = "proxyEmpty"
+    ["@type"] = "proxyEmpty"
   }
   ```
