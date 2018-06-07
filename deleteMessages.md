@@ -7,8 +7,8 @@ deleteMessages(chat_id, message_ids, revoke)
 Field|Type|Description  
 -----|----|-----------  
 `chat_id` | int53 | Chat identifier  
-`message_ids` | vector<int53> | Identifiers of messages to delete  
-`revoke` | Bool | Pass true to try to delete sent messages for all chat members (may fail if messages are too old). Is always true for Channels and SecretChats    
+`message_ids` | vector&lt;int53> | Identifiers of the messages to be deleted  
+`revoke` | Bool | Pass true to try to delete outgoing messages for all chat members (may fail if messages are too old). Always true for supergroups, channels and secret chats.
 
 ## Example
   
@@ -22,6 +22,6 @@ Field|Type|Description
   
   ```js
   {
-    _ = "ok"
+    ["@type"] = "ok"
   }
   ```  
