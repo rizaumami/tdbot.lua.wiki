@@ -272,5 +272,5 @@
 - [sendVenue](https://github.com/rizaumami/tdbot.lua/wiki/sendVenue)
 - [sendContact](https://github.com/rizaumami/tdbot.lua/wiki/sendContact)
 - [sendGame](https://github.com/rizaumami/tdbot.lua/wiki/sendGame)
-- sendInvoice](https://github.com/rizaumami/tdbot.lua/wiki/sendInvoice)
+- [sendInvoice](https://github.com/rizaumami/tdbot.lua/wiki/sendInvoice)
 - [sendForwarded](https://github.com/rizaumami/tdbot.lua/wiki/sendForwarded)
