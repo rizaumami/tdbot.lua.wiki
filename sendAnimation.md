@@ -46,7 +46,7 @@ Field|Type|Description
         animation = {
           ["@type"] = "file",
           expected_size = 89906,
-          id = 6,
+          id = 212,
           ["local"] = {
             ["@type"] = "localFile",
             can_be_deleted = false,
