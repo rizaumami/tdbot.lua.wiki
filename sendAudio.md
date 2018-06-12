@@ -21,7 +21,7 @@ Field|Type|Description
 
 ## Example
 
-* Send an audio message by its unique ids which is 212, into chat 1234567890. Add "Test" string in bold as the its caption.
+* Send an audio message by its unique ids which is 212, into chat 1234567890. Add "Test" string in bold as its caption.
 
   ```lua
   sendAudio(1234567890, msg.id, 212, "<b>Test</b>", 'html')
