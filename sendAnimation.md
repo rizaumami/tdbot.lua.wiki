@@ -21,7 +21,7 @@ Field|Type|Description
 
 ## Example
 
-* Send an animation message by its unique ids which is `212`, into chat `1234567890`. Add "Test" string in bold as the its caption.
+* Send an animation message by its unique ids which is `212`, into chat `1234567890`. Add "Test" string in bold as its caption.
 
   ```lua
   sendAnimation(1234567890, msg.id, 212, '<b>Test</b>', 'html')
