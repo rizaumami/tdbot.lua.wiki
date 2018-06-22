@@ -1,25 +1,25 @@
-Clears list of recently used stickers.
+Clears the list of recently used stickers.
 
 ```lua
-clearRecentStickers(is_attached)
+clearRecentStickers(is_attached, callback, data)
 ```  
 
 Field|Type|Description  
 -----|----|-----------  
-`is_attached` | Bool | Pass true to clear list of stickers recently attached to photo or video files, pass false to clear the list of recently sent stickers    
+`is_attached` | Bool | Pass true to clear the list of stickers recently attached to photo or video files; pass false to clear the list of recently sent stickers.
 
 ## Example
 
-Clear list of stickers recently attached to photo or video files.
+* Clear list of stickers recently attached to photo or video files.
 
-```lua
-clearRecentStickers(1)
-```  
+  ```lua
+  clearRecentStickers(1)
+  ```  
 
-Response:
+  Response:
 
-```js
-{
-  _ = "ok"
-}
-```
+  ```js
+  {
+    ["@type"] = "ok"
+  }
+  ```
