@@ -22,7 +22,7 @@ Field|Type|Description
 * Reply message `16061038592` in chat `1234567890` with a voice note message using voice note's remote id. Add "**TEST**" caption formatted in HTML.
 
   ```lua
-  sendVoiceNote(1234567890, 16061038592, AwADBQADDAADZ26TC3e99NmyQIi9Ag, '<b>TEST</b>', 'html')
+  sendVoiceNote(1234567890, 16061038592, 'AwADBQADDAADZ26TC3e99NmyQIi9Ag', '<b>TEST</b>', 'html')
   ```
 
   Response:
