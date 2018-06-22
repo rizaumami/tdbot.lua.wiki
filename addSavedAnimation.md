@@ -1,28 +1,28 @@
-Manually adds new animation to the list of saved animations.  
-New animation is added to the beginning of the list.  
-If the animation is already in the list, at first it is removed from the list.  
-Only non-secret video animations with MIME type "video/mp4" can be added to the list  
+Manually adds a new animation to the list of saved animations.  
+The new animation is added to the beginning of the list.  
+If the animation was already in the list, it is removed first.  
+Only non-secret video animations with MIME type "video/mp4" can be added to the list.
 
 ```lua
-addSavedAnimation(animation)
+addSavedAnimation(animation, callback, data)
 ```
 
 Field|Type|Description  
 -----|----|-----------  
-`animation` | InputFile | Animation file to add. Only known to server animations (i.e. successfully sent via message) can be added to the list.  
+`animation` | InputFile | The animation file to be added. Only animations known to the server (i.e. successfully sent via a message) can be added to the list. 
 
 ## Example
 
-Manually adds new animation (with animation id `17`) to the list of saved animations.  
+* Manually adds new animation (with animation id `17`) to the list of saved animations.  
 
-```lua
-addSavedAnimation(17)
-```
+  ```lua
+  addSavedAnimation(17)
+  ```
 
-Response:
+  Response:
 
-```js
-{
-  _ = "ok"
-}
-```
+  ```js
+  {
+    ["@type"] = "ok"
+  }
+  ```
