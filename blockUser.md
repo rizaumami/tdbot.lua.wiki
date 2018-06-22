@@ -1,16 +1,16 @@
-Adds user to black list  
+Adds a user to the blacklist.
 
 ```lua
-blockUser(user_id)
+blockUser(user_id, callback, data)
 ```
 
 Field|Type|Description  
 -----|----|-----------  
-`user_id` | int32 | User identifier    
+`user_id` | int32 | User identifier.   
 
 ## Example
   
-  * Adds user `133780085` to black list. 
+* Adds user `133780085` to the black list. 
   
   ```lua
   blockUser(user_id)
@@ -20,7 +20,7 @@ Field|Type|Description
   
   ```js
   {
-    _ = "ok"
+    ["@type"] = "ok"
   }
   ```
   
