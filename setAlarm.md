@@ -11,7 +11,7 @@ Field|Type|Description
 
 ## Example
   
-  * Returns Ok after `300` seconds.
+* Returns Ok after `360` seconds.
   
   ```lua
   setAlarm(360)
