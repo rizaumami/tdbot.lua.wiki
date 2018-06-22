@@ -6,7 +6,7 @@ getStorageStatisticsFast()
 
 ## Example
   
-  * Quickly returns approximate storage usage statistics.
+* get approximate storage usage statistics.
   
   ```lua
   getStorageStatisticsFast()
@@ -16,9 +16,9 @@ getStorageStatisticsFast()
   
   ```js
   {
-    _ = "storageStatisticsFast",
-    database_size = 574412,
-    files_count = 8,
-    files_size = 8666
-  }
+    ["@type"] = "storageStatisticsFast",
+    database_size = 5764236,
+    file_count = 189,
+    files_size = 229815
+  }  
   ```  
