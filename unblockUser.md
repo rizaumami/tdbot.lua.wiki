@@ -1,7 +1,7 @@
-Removes user from black list.
+Removes a user from the blacklist.
 
 ```lua
-unblockUser(user_id)
+unblockUser(user_id, callback, data)
 ```
 
 Field|Type|Description  
@@ -10,7 +10,7 @@ Field|Type|Description
 
 ## Example
   
-  * Removes user `133780085` from black list.
+* Removes user `133780085` from the black list.
   
   ```lua
   unblockUser(133780085)
@@ -20,6 +20,6 @@ Field|Type|Description
   
   ```js
   {
-    _ = "ok"
+    ["@type"] = "ok"
   }
   ```
