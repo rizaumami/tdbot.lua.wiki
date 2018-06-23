@@ -1,13 +1,13 @@
 Resets all network data usage statistics to zero.  
-Can be called before authorization  
+Can be called before authorization.
 
 ```lua
-resetNetworkStatistics()
+resetNetworkStatistics(callback, data)
 ```
 
 ## Example
   
-  * Resets all network data usage statistics to zero.  
+* Resets all network data usage statistics to zero.
   
   ```lua
   resetNetworkStatistics()
@@ -17,6 +17,6 @@ resetNetworkStatistics()
   
   ```js
   {
-    _ = "ok"
+    ["@type"] = "ok"
   }
   ```
