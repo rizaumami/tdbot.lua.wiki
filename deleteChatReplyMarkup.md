@@ -23,3 +23,7 @@ Field|Type|Description
   Response:
 
   ```js
+  {
+    ["@type"] = "ok"
+  }
+  ```
