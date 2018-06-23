@@ -245,7 +245,7 @@
 - [getCountryCode](https://github.com/rizaumami/tdbot.lua/wiki/getCountryCode)
 - [getInviteText](https://github.com/rizaumami/tdbot.lua/wiki/getInviteText)
 - [getTermsOfService](https://github.com/rizaumami/tdbot.lua/wiki/getTermsOfService)
-- setProxy
+- [setProxy](https://github.com/rizaumami/tdbot.lua/wiki/setProxy)
 - [getProxy](https://github.com/rizaumami/tdbot.lua/wiki/getProxy)
 - testCallEmpty
 - testCallString
