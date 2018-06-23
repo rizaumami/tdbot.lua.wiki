@@ -1,7 +1,7 @@
 Deletes a file from TDLib file cache.
 
 ```lua
-deleteFile(file_id)
+deleteFile(file_id, callback, data)
 ```  
 
 Field|Type|Description  
@@ -10,7 +10,7 @@ Field|Type|Description
 
 ## Example
   
-  * Deletes file `17` from TDLib file cache.
+* Deletes file `17` from TDLib file cache.
   
   ```lua
   deleteFile(17)
@@ -20,6 +20,6 @@ Field|Type|Description
   
   ```js
   {
-    _ = "ok"
+    ["@type"] = "ok"
   }
-  ```  
+  ```
