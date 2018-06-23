@@ -1,8 +1,8 @@
-Sends notification about screenshot taken in a chat.  
-Works only in private and secret chats.
+Sends a notification about a screenshot taken in a chat.  
+Supported only in private and secret chats.
 
 ```lua
-sendChatScreenshotTakenNotification(chat_id)
+sendChatScreenshotTakenNotification(chat_id, callback, data)
 ```  
 
 Field|Type|Description  
@@ -11,7 +11,7 @@ Field|Type|Description
 
 ## Example
   
-  * Sends notification about screenshot taken in a chat `697402367`.  
+* Sends notification about screenshot taken in a chat `697402367`.  
   
   ```lua
   sendChatScreenshotTakenNotification(697402367)
@@ -21,6 +21,6 @@ Field|Type|Description
   
   ```js
   {
-    _ = "ok"
+    ["@type"] = "ok"
   }
   ```
