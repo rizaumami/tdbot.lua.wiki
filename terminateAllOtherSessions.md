@@ -1,12 +1,12 @@
-Terminates all other sessions of logged in user.  
+Terminates all other sessions of the current user.
   
 ```lua
-terminateAllOtherSessions()
+terminateAllOtherSessions(callback, data)
 ```
 
 ## Example
   
-  * Terminates all other sessions of logged in user.  
+* Terminates all other sessions of the current user.
     
   ```lua
   terminateAllOtherSessions()
@@ -16,7 +16,7 @@ terminateAllOtherSessions()
   
   ```js
   {
-    _ = "ok"
+    ["@type"] = "ok"
   }
   ```
   
