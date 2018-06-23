@@ -1,27 +1,30 @@
-Sets current network type.    
-Can be called before authorization.    
-Call to this method forces reopening of all network connections mitigating delay in switching between different networks, so it should be called whenever network is changed even network type remains the same.    
-Network type is used to check if library can use network at all and for collecting detailed network data usage statistics.  
+Sets the current network type.  
+Can be called before authorization.  
+Calling this method forces all network connections to reopen, mitigating the delay in switching between different networks, so it should be called whenever the network is changed, even if the network type remains the same.
+
+Network type is used to check whether the library can use the network at all and also for collecting detailed network data usage statistics.
 
 ```lua
-setNetworkType(type)
+setNetworkType(type, callback, data)
 ```
 
 Field|Type|Description  
 -----|----|-----------  
-`type` | NetworkType | New network type, defaults to networkTypeNone  
+`type` | string | The new network type: `None`, `Mobile`, `MobileRoaming`, `WiFi` and `Other`. By default, `networkTypeOther`.
 
 
 ## Example
-  
+
+* Sets the current network type to "Mobile".
+
   ```lua
-  setNetworkType(network_type)
+  setNetworkType('Mobile')
   ```
   
   Response:
   
   ```js
   {
-    _ = "ok"
+    ["@type"] = "ok"
   }
   ```
