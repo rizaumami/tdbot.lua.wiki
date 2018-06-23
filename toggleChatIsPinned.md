@@ -26,7 +26,7 @@ Field|Type|Description
   }
   ```
   
-  * Unpin chat `1234567890`.
+* Unpin chat `1234567890`.
    
   ```lua
   toggleChatIsPinned(1234567890, 0)
