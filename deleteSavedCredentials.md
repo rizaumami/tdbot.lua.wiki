@@ -1,12 +1,12 @@
 Deletes saved credentials for all payments provider bots.
 
 ```lua
-deleteSavedCredentials()
+deleteSavedCredentials(callback, data)
 ```  
 
 ## Example
   
-  * Deletes saved credentials for all payments provider bots.
+* Deletes saved credentials for all payments provider bots.
   
   ```lua
   deleteSavedCredentials()
@@ -16,6 +16,6 @@ deleteSavedCredentials()
   
   ```js
   {
-    _ = "ok"
+    ["@type"] = "ok"
   }
   ```
