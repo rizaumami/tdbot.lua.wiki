@@ -1,12 +1,12 @@
 Deletes saved order info.
 
 ```lua
-deleteSavedOrderInfo()
+deleteSavedOrderInfo(callback, data)
 ```  
 
 ## Example
   
-  * Deletes saved order info.
+* Deletes saved order info.
   
   ```lua
   deleteSavedOrderInfo()
@@ -16,6 +16,6 @@ deleteSavedOrderInfo()
   
   ```js
   {
-    _ = "ok"
+    ["@type"] = "ok"
   }
-  ```  
+  ```
