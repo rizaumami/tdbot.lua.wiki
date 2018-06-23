@@ -1,16 +1,16 @@
-Terminates another session of logged in user. 
+Terminates a session of the current user.
 
 ```lua
-terminateSession(session_id)
+terminateSession(session_id, callback, data)
 ```
 
 Field|Type|Description  
 -----|----|-----------  
-`session_id` | int64 | Session identifier  
+`session_id` | int64 | Session identifier.  
 
 ## Example
   
-  * Terminates session `9138122827689891472` of logged in user. 
+* Terminates session `9138122827689891472` of the current user. 
   
   ```lua
   terminateSession(9138122827689891472)
@@ -20,7 +20,7 @@ Field|Type|Description
   
   ```js
   {
-    _ = "ok"
+    ["@type"] = "ok"
   }
   ```
   
