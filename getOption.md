@@ -1,6 +1,5 @@
-Returns value of an option by its name.  
-See list of available options on https://core.telegram.org/tdlib/options.  
-Can be called before authorization  
+Returns the value of an option by its name. (Check the list of available options on https://core.telegram.org/tdlib/options.)  
+Can be called before authorization.
 
 ```lua
 getOption(name)
@@ -8,7 +7,7 @@ getOption(name)
 
 Field|Type|Description  
 -----|----|-----------  
-`name` | string | Name of the option    
+`name` | string | The name of the option.
 
 ## Example
 
@@ -22,8 +21,8 @@ Field|Type|Description
   
   ```js
   {
-    _ = "optionValueInteger",
-    value = 339592328
+    ["@type"] = "optionValueInteger",
+    value = 11223344
   }
   ```
 
@@ -37,7 +36,8 @@ Field|Type|Description
   
   ```js
   {
-    _ = "optionValueInteger",
-    value = 1504948644
+    ["@type"] = "optionValueInteger",
+    value = 1518316196
   }
+  ```
   
