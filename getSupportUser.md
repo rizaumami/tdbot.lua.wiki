@@ -1,4 +1,4 @@
-Returns user that can be contacted to get support.
+Returns a user that can be contacted to get support.
 
 ```lua  
 getSupportUser()
@@ -6,7 +6,7 @@ getSupportUser()
 
 ## Example
 
-* Get user that can be contacted to get support.
+* Get a user that can be contacted to get support.
   
   ```lua  
   getSupportUser()
@@ -16,52 +16,76 @@ getSupportUser()
   
   ```js
   {
-    _ = "user",
-    first_name = "Telegram",
-    foreign_link = {
-      _ = "linkStateNone"
-    },
+    ["@type"] = "user",
+    first_name = "Volunteer Support",
     have_access = true,
     id = 460000,
-    is_verified = true,
+    incoming_link = {
+      ["@type"] = "linkStateNone"
+    },
+    is_verified = false,
     language_code = "",
     last_name = "",
-    my_link = {
-      _ = "linkStateKnowsPhoneNumber"
+    outgoing_link = {
+      ["@type"] = "linkStateKnowsPhoneNumber"
     },
     phone_number = "42460",
     profile_photo = {
-      _ = "profilePhoto",
+      ["@type"] = "profilePhoto",
       big = {
-        _ = "file",
-        id = 195,
-        is_being_downloaded = false,
-        is_being_uploaded = false,
-        local_size = 0,
-        path = "",
-        persistent_id = "AQADAQADrKcxG-AEBwAJXjDbKQAEoVZdg3yvQhz3ZgACAg",
-        remote_size = 0,
+        ["@type"] = "file",
+        expected_size = 0,
+        id = 6,
+        ["local"] = {
+          ["@type"] = "localFile",
+          can_be_deleted = false,
+          can_be_downloaded = true,
+          downloaded_prefix_size = 0,
+          downloaded_size = 0,
+          is_downloading_active = false,
+          is_downloading_completed = false,
+          path = ""
+        },
+        remote = {
+          ["@type"] = "remoteFile",
+          id = "AQADAQADNqgxG-AEBwAJdir3LwAEU59SwnvdwCZPWwEAAQI",
+          is_uploading_active = false,
+          is_uploading_completed = true,
+          uploaded_size = 0
+        },
         size = 0
       },
-      id = "1975685412399020",
+      id = "1975685412399158",
       small = {
-        _ = "file",
-        id = 194,
-        is_being_downloaded = false,
-        is_being_uploaded = false,
-        local_size = 0,
-        path = "",
-        persistent_id = "AQADAQADrKcxG-AEBwAJXjDbKQAEoX_NyX7Vc771ZgACAg",
-        remote_size = 0,
+        ["@type"] = "file",
+        expected_size = 0,
+        id = 5,
+        ["local"] = {
+          ["@type"] = "localFile",
+          can_be_deleted = false,
+          can_be_downloaded = true,
+          downloaded_prefix_size = 0,
+          downloaded_size = 0,
+          is_downloading_active = false,
+          is_downloading_completed = false,
+          path = ""
+        },
+        remote = {
+          ["@type"] = "remoteFile",
+          id = "AQADAQADNqgxG-AEBwAJdir3LwAE70OPua5PGtNNWwEAAQI",
+          is_uploading_active = false,
+          is_uploading_completed = true,
+          uploaded_size = 0
+        },
         size = 0
       }
     },
     restriction_reason = "",
     status = {
-      _ = "userStatusRecently"
+      ["@type"] = "userStatusRecently"
     },
     type = {
-      _ = "userTypeGeneral"
+      ["@type"] = "userTypeRegular"
     },
     username = ""
   }
