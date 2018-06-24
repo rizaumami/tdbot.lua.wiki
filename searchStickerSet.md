@@ -1,16 +1,16 @@
-Searches sticker set by its short name.  
+Searches for a sticker set by its name.
 
 ```lua
-searchStickerSet(name)
+searchStickerSet(name, callback, data)
 ```
 
 Field|Type|Description  
 -----|----|-----------  
-`name` | string | Name of the sticker set    
+`name` | string |  Name of the sticker set.
 
 ## Example
   
-  * Searches "kabayankababayan "sticker set.
+* Searches "kabayankababayan "sticker set.
   
   ```lua
   searchStickerSet('kabayankababayan')
@@ -20,70 +20,154 @@ Field|Type|Description
   
   ```js
   {
-    _ = "stickerSet",
+    ["@type"] = "stickerSet",
     emojis = {
       {
-        _ = "stickerEmojis",
+        ["@type"] = "stickerEmojis",
         emojis = {
-          [0] = "☺"
+          "🤔"
         }
       },
       {
-        _ = "stickerEmojis",
+        ["@type"] = "stickerEmojis",
         emojis = {
-          [0] = "👌"
+          "☺"
         }
       },
       {
-        _ = "stickerEmojis",
+        ["@type"] = "stickerEmojis",
         emojis = {
-          [0] = "😑"
+          "👌"
         }
       },
-      [0] = {
-        _ = "stickerEmojis",
+      {
+        ["@type"] = "stickerEmojis",
         emojis = {
-          [0] = "🤔"
+          "😑"
         }
       }
     },
     id = "106963033770688513",
     is_archived = false,
-    is_installed = true,
+    is_installed = false,
     is_masks = false,
     is_official = false,
     is_viewed = true,
     name = "kabayankababayan",
     stickers = {
       {
-        _ = "sticker",
+        ["@type"] = "sticker",
+        emoji = "🤔",
+        height = 512,
+        is_mask = false,
+        set_id = "106963033770688513",
+        sticker = {
+          ["@type"] = "file",
+          expected_size = 31946,
+          id = 5,
+          ["local"] = {
+            ["@type"] = "localFile",
+            can_be_deleted = false,
+            can_be_downloaded = true,
+            downloaded_prefix_size = 0,
+            downloaded_size = 0,
+            is_downloading_active = false,
+            is_downloading_completed = false,
+            path = ""
+          },
+          remote = {
+            ["@type"] = "remoteFile",
+            id = "CAADBQADfAMAAlACfAEv6rD_7YKNPAI",
+            is_uploading_active = false,
+            is_uploading_completed = true,
+            uploaded_size = 31946
+          },
+          size = 31946
+        },
+        thumbnail = {
+          ["@type"] = "photoSize",
+          height = 128,
+          photo = {
+            ["@type"] = "file",
+            expected_size = 5360,
+            id = 6,
+            ["local"] = {
+              ["@type"] = "localFile",
+              can_be_deleted = false,
+              can_be_downloaded = true,
+              downloaded_prefix_size = 0,
+              downloaded_size = 0,
+              is_downloading_active = false,
+              is_downloading_completed = false,
+              path = ""
+            },
+            remote = {
+              ["@type"] = "remoteFile",
+              id = "AAQFABMH98syAASVtpnZW0dNyk0fAAIC",
+              is_uploading_active = false,
+              is_uploading_completed = true,
+              uploaded_size = 5360
+            },
+            size = 5360
+          },
+          type = "m",
+          width = 128
+        },
+        width = 512
+      },
+      {
+        ["@type"] = "sticker",
         emoji = "☺️",
         height = 512,
         is_mask = false,
         set_id = "106963033770688513",
         sticker = {
-          _ = "file",
-          id = 4,
-          is_being_downloaded = false,
-          is_being_uploaded = false,
-          local_size = 0,
-          path = "",
-          persistent_id = "CAADBQADfQMAAlACfAFtN6AMLk0ldQI",
-          remote_size = 21696,
+          ["@type"] = "file",
+          expected_size = 21696,
+          id = 7,
+          ["local"] = {
+            ["@type"] = "localFile",
+            can_be_deleted = false,
+            can_be_downloaded = true,
+            downloaded_prefix_size = 0,
+            downloaded_size = 0,
+            is_downloading_active = false,
+            is_downloading_completed = false,
+            path = ""
+          },
+          remote = {
+            ["@type"] = "remoteFile",
+            id = "CAADBQADfQMAAlACfAFtN6AMLk0ldQI",
+            is_uploading_active = false,
+            is_uploading_completed = true,
+            uploaded_size = 21696
+          },
           size = 21696
         },
-        thumb = {
-          _ = "photoSize",
+        thumbnail = {
+          ["@type"] = "photoSize",
           height = 128,
           photo = {
-            _ = "file",
-            id = 3,
-            is_being_downloaded = false,
-            is_being_uploaded = false,
-            local_size = 0,
-            path = "",
-            persistent_id = "AAQFABOp6MsyAARJVZCf78pQyTc1AAIC",
-            remote_size = 3492,
+            ["@type"] = "file",
+            expected_size = 3492,
+            id = 8,
+            ["local"] = {
+              ["@type"] = "localFile",
+              can_be_deleted = false,
+              can_be_downloaded = true,
+              downloaded_prefix_size = 0,
+              downloaded_size = 0,
+              is_downloading_active = false,
+              is_downloading_completed = false,
+              path = ""
+            },
+            remote = {
+              ["@type"] = "remoteFile",
+              id = "AAQFABOp6MsyAARJVZCf78pQyTc1AAIC",
+              is_uploading_active = false,
+              is_uploading_completed = true,
+              uploaded_size = 3492
+            },
             size = 3492
           },
           type = "m",
@@ -92,34 +176,58 @@ Field|Type|Description
         width = 285
       },
       {
-        _ = "sticker",
+        ["@type"] = "sticker",
         emoji = "👌",
         height = 512,
         is_mask = false,
         set_id = "106963033770688513",
         sticker = {
-          _ = "file",
-          id = 8,
-          is_being_downloaded = false,
-          is_being_uploaded = false,
-          local_size = 0,
-          path = "",
-          persistent_id = "CAADBQADfwMAAlACfAGaLLFhuPCP4wI",
-          remote_size = 27614,
+          ["@type"] = "file",
+          expected_size = 27614,
+          id = 9,
+          ["local"] = {
+            ["@type"] = "localFile",
+            can_be_deleted = false,
+            can_be_downloaded = true,
+            downloaded_prefix_size = 0,
+            downloaded_size = 0,
+            is_downloading_active = false,
+            is_downloading_completed = false,
+            path = ""
+          },
+          remote = {
+            ["@type"] = "remoteFile",
+            id = "CAADBQADfwMAAlACfAGaLLFhuPCP4wI",
+            is_uploading_active = false,
+            is_uploading_completed = true,
+            uploaded_size = 27614
+          },
           size = 27614
         },
-        thumb = {
-          _ = "photoSize",
+        thumbnail = {
+          ["@type"] = "photoSize",
           height = 128,
           photo = {
-            _ = "file",
-            id = 7,
-            is_being_downloaded = false,
-            is_being_uploaded = false,
-            local_size = 0,
-            path = "",
-            persistent_id = "AAQFABPtocoyAASEFJzwAAGtuKysAwACAg",
-            remote_size = 4612,
+            ["@type"] = "file",
+            expected_size = 4612,
+            id = 10,
+            ["local"] = {
+              ["@type"] = "localFile",
+              can_be_deleted = false,
+              can_be_downloaded = true,
+              downloaded_prefix_size = 0,
+              downloaded_size = 0,
+              is_downloading_active = false,
+              is_downloading_completed = false,
+              path = ""
+            },
+            remote = {
+              ["@type"] = "remoteFile",
+              id = "AAQFABPtocoyAASEFJzwAAGtuKysAwACAg",
+              is_uploading_active = false,
+              is_uploading_completed = true,
+              uploaded_size = 4612
+            },
             size = 4612
           },
           type = "m",
@@ -128,71 +236,59 @@ Field|Type|Description
         width = 512
       },
       {
-        _ = "sticker",
+        ["@type"] = "sticker",
         emoji = "😑",
         height = 512,
         is_mask = false,
         set_id = "106963033770688513",
         sticker = {
-          _ = "file",
-          id = 6,
-          is_being_downloaded = false,
-          is_being_uploaded = false,
-          local_size = 0,
-          path = "",
-          persistent_id = "CAADBQADgAMAAlACfAFhtXqG7gU9hQI",
-          remote_size = 26196,
+          ["@type"] = "file",
+          expected_size = 26196,
+          id = 11,
+          ["local"] = {
+            ["@type"] = "localFile",
+            can_be_deleted = false,
+            can_be_downloaded = true,
+            downloaded_prefix_size = 0,
+            downloaded_size = 0,
+            is_downloading_active = false,
+            is_downloading_completed = false,
+            path = ""
+          },
+          remote = {
+            ["@type"] = "remoteFile",
+            id = "CAADBQADgAMAAlACfAFhtXqG7gU9hQI",
+            is_uploading_active = false,
+            is_uploading_completed = true,
+            uploaded_size = 26196
+          },
           size = 26196
         },
-        thumb = {
-          _ = "photoSize",
+        thumbnail = {
+          ["@type"] = "photoSize",
           height = 128,
           photo = {
-            _ = "file",
-            id = 5,
-            is_being_downloaded = false,
-            is_being_uploaded = false,
-            local_size = 0,
-            path = "",
-            persistent_id = "AAQFABOYkMoyAAS-gsg55MJperYLAAIC",
-            remote_size = 4624,
+            ["@type"] = "file",
+            expected_size = 4624,
+            id = 12,
+            ["local"] = {
+              ["@type"] = "localFile",
+              can_be_deleted = false,
+              can_be_downloaded = true,
+              downloaded_prefix_size = 0,
+              downloaded_size = 0,
+              is_downloading_active = false,
+              is_downloading_completed = false,
+              path = ""
+            },
+            remote = {
+              ["@type"] = "remoteFile",
+              id = "AAQFABOYkMoyAAS-gsg55MJperYLAAIC",
+              is_uploading_active = false,
+              is_uploading_completed = true,
+              uploaded_size = 4624
+            },
             size = 4624
-          },
-          type = "m",
-          width = 128
-        },
-        width = 512
-      },
-      [0] = {
-        _ = "sticker",
-        emoji = "🤔",
-        height = 512,
-        is_mask = false,
-        set_id = "106963033770688513",
-        sticker = {
-          _ = "file",
-          id = 22,
-          is_being_downloaded = false,
-          is_being_uploaded = false,
-          local_size = 0,
-          path = "",
-          persistent_id = "CAADBQADfAMAAlACfAEv6rD_7YKNPAI",
-          remote_size = 31946,
-          size = 31946
-        },
-        thumb = {
-          _ = "photoSize",
-          height = 128,
-          photo = {
-            _ = "file",
-            id = 21,
-            is_being_downloaded = false,
-            is_being_uploaded = false,
-            local_size = 0,
-            path = "",
-            persistent_id = "AAQFABMH98syAASVtpnZW0dNyk0fAAIC",
-            remote_size = 5360,
-            size = 5360
           },
           type = "m",
           width = 128
@@ -203,3 +299,4 @@ Field|Type|Description
     title = "kabayankababayan"
   }
   ```
+  
