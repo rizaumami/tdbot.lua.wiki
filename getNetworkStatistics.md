@@ -11,7 +11,7 @@ Field|Type|Description
 
 ## Example
   
-  * Get current network data usage statistics.  
+* Get current network data usage statistics.  
   
   ```lua
   getNetworkStatistics(1)  
@@ -21,20 +21,20 @@ Field|Type|Description
   
   ```js
   {
-    _ = "networkStatistics",
+    ["@type"] = "networkStatistics",
     entries = {
-      [0] = {
-        _ = "networkStatisticsEntryFile",
+      {
+        ["@type"] = "networkStatisticsEntryFile",
         file_type = {
-          _ = "fileTypeNone"
+          ["@type"] = "fileTypeNone"
         },
         network_type = {
-          _ = "networkTypeOther"
+          ["@type"] = "networkTypeOther"
         },
-        received_bytes = 1292,
-        sent_bytes = 476
+        received_bytes = 1832,
+        sent_bytes = 848
       }
     },
-    since_date = 1505744066
+    since_date = 1529822268
   }
   ```
