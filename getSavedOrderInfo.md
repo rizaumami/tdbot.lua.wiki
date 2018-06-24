@@ -1,7 +1,7 @@
-Returns saved order info if any.
+Returns saved order info, if any.
 
 ```lua
-getSavedOrderInfo()
+getSavedOrderInfo(callback, data)
 ```
 
 ## Example
@@ -12,10 +12,12 @@ getSavedOrderInfo()
   getSavedOrderInfo()
   ```
     
-  Response
+  Response:
   
   ```js
   {
-    _ = "ok"
+    ["@type"] = "error",
+    code = 404,
+    message = "Not Found"
   }
   ```
