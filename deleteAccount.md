@@ -1,5 +1,5 @@
-Deletes the account of currently logged in user, deleting from the server all information associated with it.  
-Account's phone number can be used to create new account, but only once in two weeks.
+Deletes the account of the current user, deleting all information associated with the user from the server.  
+The phone number of the account can be used to create a new account.
 
 ```lua
 deleteAccount(reason)
@@ -7,11 +7,11 @@ deleteAccount(reason)
 
 Field|Type|Description  
 -----|----|-----------  
-`reason` | string | Optional reason of account deletion    
+`reason` | string | The reason why the account was deleted; optional.
 
 ## Example
   
-  * Deletes the account of currently logged in user, deleting from the server all information associated with it.  
+* Deletes the account of currently logged in user, deleting from the server all information associated with it.  
   
   ```lua
   deleteAccount('Testing tdbot.lua')
@@ -23,7 +23,7 @@ Field|Type|Description
   
   ```js
   {
-    _ = "error",
+    ["@type"] = "error",
     code = 500,
     message = "Receive false as result of the request"
   }
