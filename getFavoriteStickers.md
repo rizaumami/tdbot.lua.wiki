@@ -1,7 +1,7 @@
 Returns favorite stickers.
 
 ```lua
-getFavoriteStickers()
+getFavoriteStickers(callback, data)
 ```
 
 ## Example
@@ -16,40 +16,64 @@ getFavoriteStickers()
   
   ```js
   {
-    _ = "stickers",
+    ["@type"] = "stickers",
     stickers = {
       [0] = {
-        _ = "sticker",
-        emoji = "👌",
+        ["@type"] = "sticker",
+        emoji = "😜",
         height = 512,
         is_mask = false,
-        set_id = "106963033770688513",
+        set_id = "371489309322117125",
         sticker = {
-          _ = "file",
-          id = 9,
-          is_being_downloaded = false,
-          is_being_uploaded = false,
-          local_size = 0,
-          path = "",
-          persistent_id = "CAADBQADfwMAAlACfAGaLLFhuPCP4wI",
-          remote_size = 27614,
-          size = 27614
+          ["@type"] = "file",
+          expected_size = 33924,
+          id = 18,
+          ["local"] = {
+            ["@type"] = "localFile",
+            can_be_deleted = false,
+            can_be_downloaded = true,
+            downloaded_prefix_size = 0,
+            downloaded_size = 0,
+            is_downloading_active = false,
+            is_downloading_completed = false,
+            path = ""
+          },
+          remote = {
+            ["@type"] = "remoteFile",
+            id = "CAADBQADPQIAAo_LJwVdMB_dQXl61wI",
+            is_uploading_active = false,
+            is_uploading_completed = true,
+            uploaded_size = 33924
+          },
+          size = 33924
         },
-        thumb = {
-          _ = "photoSize",
+        thumbnail = {
+          ["@type"] = "photoSize",
           height = 128,
           photo = {
-            _ = "file",
-            id = 8,
-            is_being_downloaded = false,
-            is_being_uploaded = false,
-            local_size = 0,
-            path = "",
-            persistent_id = "AAQFABPtocoyAASEFJzwAAGtuKysAwACAg",
-            remote_size = 4612,
-            size = 4612
+            ["@type"] = "file",
+            expected_size = 5786,
+            id = 17,
+            ["local"] = {
+              ["@type"] = "localFile",
+              can_be_deleted = false,
+              can_be_downloaded = true,
+              downloaded_prefix_size = 0,
+              downloaded_size = 0,
+              is_downloading_active = false,
+              is_downloading_completed = false,
+              path = ""
+            },
+            remote = {
+              ["@type"] = "remoteFile",
+              id = "AAQFABOPk8oyAARpJLBNJYUXKjJRAAIC",
+              is_uploading_active = false,
+              is_uploading_completed = true,
+              uploaded_size = 5786
+            },
+            size = 5786
           },
-          type = "m",
+          type = "s",
           width = 128
         },
         width = 512
