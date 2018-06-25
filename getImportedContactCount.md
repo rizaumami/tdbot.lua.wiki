@@ -1,12 +1,12 @@
-Returns total number of imported contacts.
+Returns the total number of imported contacts.
 
 ```lua
-getImportedContactCount()
+getImportedContactCount(callback, data)
 ```
 
 ## Example
   
-  * Get total number of imported contacts.
+* Get the total number of imported contacts.
   
   ```lua
   getImportedContactCount()
@@ -15,4 +15,9 @@ getImportedContactCount()
   Response:
   
   ```js
+  {
+    ["@type"] = "count",
+    count = 1
+  }
   ```
+  
