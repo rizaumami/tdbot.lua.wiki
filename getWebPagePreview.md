@@ -1,18 +1,18 @@
-Returns web page preview by text of the message.  
-Do not call this function to often.  
-Returns error 404 if web page has no preview.
+Returns a web page preview by the text of the message.  
+Do not call this function too often.  
+Returns a 404 error if the web page has no preview.
 
 ```lua
-getWebPagePreview(message_text)
+getWebPagePreview(text, callback, data)
 ```  
 
 Field|Type|Description  
 -----|----|-----------  
-`message_text` | string | Message text    
+`message_text` | string | Message text with formatting.
 
 ## Example
   
-  * Get web page preview by text of the message.  
+* Get web page preview by text of the message.  
   
   ```lua
   getWebPagePreview('http://m.gsmarena.com/xiaomi_google_android_one-news-26847.php')
