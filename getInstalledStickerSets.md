@@ -1,16 +1,16 @@
-Returns list of installed sticker sets.
+Returns a list of installed sticker sets.
 
 ```lua
-getInstalledStickerSets(is_masks)
+getInstalledStickerSets(is_masks, callback, data)
 ```  
 
 Field|Type|Description  
 -----|----|-----------  
-`is_masks` | Bool | Pass true to return mask sticker sets, pass false to return ordinary sticker sets    
+`is_masks` | Bool | Pass true to return mask sticker sets; pass false to return ordinary sticker sets.   
 
 ## Example
   
-  * Get list of installed sticker sets.
+* Get a list of installed sticker sets.
   
   ```lua
   getInstalledStickerSets(0)
@@ -20,48 +20,89 @@ Field|Type|Description
   
   ```js
   {
-    _ = "stickerSets",
+    ["@type"] = "stickerSets",
     sets = {
-      [0] = {
-        _ = "stickerSetInfo",
-        covers = {
-          [0] = {
-            _ = "sticker",
-            emoji = "💪",
-            height = 512,
-            is_mask = false,
-            set_id = "1842540969984001",
-            sticker = {
-              _ = "file",
-              id = 328,
-              is_being_downloaded = false,
-              is_being_uploaded = false,
-              local_size = 0,
-              path = "",
-              persistent_id = "CAADBQADHAADyIsGAAFzjQavel2uswI",
-              remote_size = 39518,
-              size = 39518
-            },
-            thumb = {
-              _ = "photoSize",
-              height = 128,
-              photo = {
-                _ = "file",
-                id = 327,
-                is_being_downloaded = false,
-                is_being_uploaded = false,
-                local_size = 0,
-                path = "",
-                persistent_id = "AAQFABPqybEyAAQaWJTvHDbijg04AQABAg",
-                remote_size = 6204,
-                size = 6204
-              },
-              type = "m",
-              width = 127
-            },
-            width = 510
-          }
-        },
+      {
+        ["@type"] = "stickerSetInfo",
+        covers = {},
+        id = "1541480731950186501",
+        is_archived = false,
+        is_installed = true,
+        is_masks = false,
+        is_official = false,
+        is_viewed = true,
+        name = "Tahbul",
+        size = 75,
+        title = "TahuBulat"
+      },
+      {
+        ["@type"] = "stickerSetInfo",
+        covers = {},
+        id = "283944415402131457",
+        is_archived = false,
+        is_installed = true,
+        is_masks = false,
+        is_official = false,
+        is_viewed = true,
+        name = "MeowZhuaComplete",
+        size = 120,
+        title = "Meow Zhua Zhua"
+      },
+      {
+        ["@type"] = "stickerSetInfo",
+        covers = {},
+        id = "106963033770688513",
+        is_archived = false,
+        is_installed = true,
+        is_masks = false,
+        is_official = false,
+        is_viewed = true,
+        name = "kabayankababayan",
+        size = 4,
+        title = "kabayankababayan"
+      },
+      {
+        ["@type"] = "stickerSetInfo",
+        covers = {},
+        id = "961295285223426",
+        is_archived = false,
+        is_installed = true,
+        is_masks = false,
+        is_official = false,
+        is_viewed = true,
+        name = "SuperPepe",
+        size = 23,
+        title = "Pepelicious"
+      },
+      {
+        ["@type"] = "stickerSetInfo",
+        covers = {},
+        id = "822095790297055233",
+        is_archived = false,
+        is_installed = true,
+        is_masks = false,
+        is_official = false,
+        is_viewed = true,
+        name = "Artistboy",
+        size = 25,
+        title = "Pierre de Penciliere"
+      },
+      {
+        ["@type"] = "stickerSetInfo",
+        covers = {},
+        id = "7173162320003073",
+        is_archived = false,
+        is_installed = true,
+        is_masks = false,
+        is_official = false,
+        is_viewed = true,
+        name = "Animals",
+        size = 35,
+        title = "Just zoo it! (@TrendingStickers)"
+      },
+      {
+        ["@type"] = "stickerSetInfo",
+        covers = {},
         id = "1842540969984001",
         is_archived = false,
         is_installed = true,
@@ -73,6 +114,6 @@ Field|Type|Description
         title = "Great Minds"
       }
     },
-    total_count = 1
+    total_count = 7
   }
-  ```  
+  ```
