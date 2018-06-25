@@ -1,7 +1,7 @@
 Returns saved animations.
 
 ```lua
-getSavedAnimations()
+getSavedAnimations(callback, data)
 ```  
 
 ## Example
@@ -13,49 +13,69 @@ getSavedAnimations()
   ```  
   
   Response:
-  
   ```js
   {
-    _ = "animations",
+    ["@type"] = "animations",
     animations = {
-      {
-        -- animations array --
-      },
       [0] = {
-        _ = "animation",
+        ["@type"] = "animation",
         animation = {
-          _ = "file",
-          id = 2,
-          is_being_downloaded = false,
-          is_being_uploaded = false,
-          local_size = 0,
-          path = "",
-          persistent_id = "CgADBQADCQADtIohVfgqav7bE2KJAg",
-          remote_size = 96053,
-          size = 96053
+          ["@type"] = "file",
+          expected_size = 89906,
+          id = 176,
+          ["local"] = {
+            ["@type"] = "localFile",
+            can_be_deleted = false,
+            can_be_downloaded = true,
+            downloaded_prefix_size = 0,
+            downloaded_size = 0,
+            is_downloading_active = false,
+            is_downloading_completed = false,
+            path = ""
+          },
+          remote = {
+            ["@type"] = "remoteFile",
+            id = "CgADBAAD9oEAAu4cZAdMVj7qI9SY5gI",
+            is_uploading_active = false,
+            is_uploading_completed = true,
+            uploaded_size = 89906
+          },
+          size = 89906
         },
-        duration = 21,
-        file_name = "tdbot.mp4",
-        height = 818,
+        duration = 3,
+        file_name = "giphy.mp4",
+        height = 264,
         mime_type = "video/mp4",
-        thumb = {
-          _ = "photoSize",
-          height = 90,
+        thumbnail = {
+          ["@type"] = "photoSize",
+          height = 49,
           photo = {
-            _ = "file",
-            id = 1,
-            is_being_downloaded = false,
-            is_being_uploaded = false,
-            local_size = 0,
-            path = "",
-            persistent_id = "AAQFABOdRtAyAAQQQY90mbjoSD5FAAIC",
-            remote_size = 893,
-            size = 893
+            ["@type"] = "file",
+            expected_size = 1980,
+            id = 175,
+            ["local"] = {
+              ["@type"] = "localFile",
+              can_be_deleted = false,
+              can_be_downloaded = true,
+              downloaded_prefix_size = 0,
+              downloaded_size = 0,
+              is_downloading_active = false,
+              is_downloading_completed = false,
+              path = ""
+            },
+            remote = {
+              ["@type"] = "remoteFile",
+              id = "AAQEABP0WGEZAASV_ulEnlO8qN-yAAIC",
+              is_uploading_active = false,
+              is_uploading_completed = true,
+              uploaded_size = 1980
+            },
+            size = 1980
           },
           type = "s",
-          width = 87
+          width = 90
         },
-        width = 792
+        width = 480
       }
     }
   }
