@@ -1,17 +1,17 @@
-Returns users blocked by the current user.
+ Returns users that were blocked by the current user.
 
 ```lua
-getBlockedUsers(offset, limit)
+getBlockedUsers(offset, limit, callback, data)
 ```  
 
 Field|Type|Description  
 -----|----|-----------  
-`offset` | int32 | Number of users to skip in result, must be non-negative     
-`limit` | int32 | Maximum number of users to return, can't be greater than 100    
+`offset` | int32 | Number of users to skip in the result; must be non-negative.   
+`limit` | int32 | Maximum number of users to return; up to 100.   
 
 ## Example
   
-  * Get `10` users blocked by the current user.
+* Get `10` users blocked by the current user.
   
   ```lua
   getBlockedUsers(0, 10)
@@ -21,7 +21,7 @@ Field|Type|Description
   
   ```js
   {
-    _ = "users",
+    ["@type"] = "users",
     total_count = 9,
     user_ids = {
       111111111,
@@ -32,7 +32,7 @@ Field|Type|Description
       999978881,
       112233445,
       555555555,
-      [0] = 109839758
+      109839758
     }
   }
   ```
