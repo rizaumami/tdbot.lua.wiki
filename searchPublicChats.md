@@ -1,34 +1,33 @@
-Searches public chats by prefix of their username.  
-Currently only private and channel (including supergroup) chats can be public.  
-Returns meaningful number of results.  
-Returns nothing if length of the searched username prefix is less than 5.  
-Excludes private chats with contacts from the results.
+Searches public chats by looking for specified query in their username and title.  
+Currently only private chats, supergroups and channels can be public.  
+Returns a meaningful number of results.  
+Returns nothing if the length of the searched username prefix is less than 5.  
+Excludes private chats with contacts and chats from the chat list from the results.
 
 ```lua
-searchPublicChat(username_prefix)
+searchPublicChats(query, callback, data)
 ```
 
 Field|Type|Description  
 -----|----|-----------  
-`username_prefix` | string | Prefix of the username to search    
+`query` | string | Query to search for
 
 ## Example
   
-  * Searches public chats prefix by username "pegel". 
+* Searches public chats by looking for "pegel" in their username and title.  
   
   ```lua
-  searchPublicChat('pegel')
+  searchPublicChats('pegel')
   ```
   
   Response:
   
   ```js
   {
-    _ = "chats",
+    ["@type"] = "chats",
     chat_ids = {
-      112350641,
-      383115544,
-      [0] = 98067533
+      "-1001022280240",
+      98067533
     }
   }
   ```
