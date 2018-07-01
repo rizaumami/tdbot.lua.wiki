@@ -1,12 +1,12 @@
-Returns period of inactivity, after which the account of currently logged in user will be automatically deleted.
+Returns the period of inactivity after which the account of the current user will automatically be deleted.
 
 ```lua
-getAccountTtl()
+getAccountTtl(callback, data)
 ```
 
 ## Example
   
-  * Returns period of inactivity, after which the account of currently logged in user will be automatically deleted.
+* Returns period of inactivity, after which the account of currently logged in user will be automatically deleted.
   
   ```lua
   getAccountTtl()
@@ -16,8 +16,8 @@ getAccountTtl()
   
   ```js
   {
-    _ = "accountTtl",
-    days = 365
+    ["@type"] = "accountTtl",
+    days = 182
   }
   ```
   
