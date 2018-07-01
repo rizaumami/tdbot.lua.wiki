@@ -1,12 +1,12 @@
-Returns all active sessions of logged in user.
+Returns all active sessions of the current user.
 
 ```lua  
-getActiveSessions()
+getActiveSessions(callback, data)
 ```
 
 ## Example
 
-* Get all active sessions of logged in user.
+* Get all active sessions of the current user.
   
   ```lua  
   getActiveSessions()
@@ -15,60 +15,59 @@ getActiveSessions()
   Response:
   
   ```js
-  
   {
-    _ = "sessions",
+    ["@type"] = "sessions",
     sessions = {
       {
-        _ = "session",
-        app_id = 2040,
-        app_name = "Telegram Desktop",
-        app_version = "1.1.19",
+        ["@type"] = "session",
+        api_id = 2899,
+        application_name = "TelegramCli",
+        application_version = "1.6.3, TDLib 1.2.0",
         country = "Jakarta Raya, Indonesia",
-        device_model = "PC",
-        id = "9138122827689891472",
-        ip = "123.456.78.90",
-        is_current = false,
-        is_official_app = true,
-        last_active_date = 1504139249,
-        log_in_date = 1501752047,
-        platform = "",
+        device_model = "Unix/Console/Bot",
+        id = "0",
+        ip = "114.4.214.15",
+        is_current = true,
+        is_official_application = false,
+        last_active_date = 1530435668,
+        log_in_date = 1527621580,
+        platform = "Unix Console",
         region = "",
-        system_version = "Linux"
+        system_version = "UNIX/??"
       },
       {
-        _ = "session",
-        app_id = 2899,
-        app_name = "TelegramCli",
-        app_version = "1.6.3, TDLib 0.98",
+        ["@type"] = "session",
+        api_id = 6,
+        application_name = "Telegram Android",
+        application_version = "4.8.10",
         country = "Jakarta Raya, Indonesia",
-        device_model = "Console",
-        id = "-2499748363334306956",
-        ip = "123.456.78.90",
+        device_model = "XiaomiMi-4c",
+        id = "2643332864221423305",
+        ip = "114.4.214.15",
         is_current = false,
-        is_official_app = false,
-        last_active_date = 1503939314,
-        log_in_date = 1503938205,
-        platform = "Unix Console",
+        is_official_application = true,
+        last_active_date = 1530432870,
+        log_in_date = 1518830230,
+        platform = "Android",
         region = "",
-        system_version = "UNIX/XX"
+        system_version = "SDK 24"
       },
-      [0] = {
-        _ = "session",
-        app_id = 2899,
-        app_name = "TelegramCli",
-        app_version = "1.6.3, TDLib 0.98",
+      {
+        ["@type"] = "session",
+        api_id = 2040,
+        application_name = "Telegram Desktop",
+        application_version = "1.3.9",
         country = "Jakarta Raya, Indonesia",
-        device_model = "Console",
-        id = 0,
-        ip = "123.456.78.90",
-        is_current = true,
-        is_official_app = false,
-        last_active_date = 1504152234,
-        log_in_date = 1503937399,
-        platform = "Unix Console",
+        device_model = "PC 64bit",
+        id = "4352388900653744656",
+        ip = "114.4.214.15",
+        is_current = false,
+        is_official_application = true,
+        last_active_date = 1530422100,
+        log_in_date = 1527210447,
+        platform = "",
         region = "",
-        system_version = "UNIX/XX"
+        system_version = "Linux GNOME"
       }
     }
   }
