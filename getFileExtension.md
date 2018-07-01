@@ -1,20 +1,20 @@
-Returns file's extension guessing only by its mime type.  
-Returns empty string on failure.  
-Offline method.  
+Returns the extension of a file, guessed by its MIME type.  
+Returns an empty string on failure.  
+This is an offline method.  
 Can be called before authorization.  
-Can be called synchronously.  
+Can be called synchronously.
  
 ```lua
-getFileExtension(mimet_ype)
+getFileExtension(mime_type, callback, data)
 ```
 
 Field|Type|Description  
 -----|----|--------- 
-`mime_type` | string | Mime type of the file
+`mime_type` | string |  The MIME type of the file.
 
 ## Example
 
-* Returns file's extension guessing only by its mime type. 
+* Get file's extension guessing only by its mime type. 
   
   ```lua
   getFileExtension('application/javascript')
@@ -24,7 +24,7 @@ Field|Type|Description
   
   ```js
   {
-    _ = "text",
+    ["@type"] = "text",
     text = "js"
   }
   ```
