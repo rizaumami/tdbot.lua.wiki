@@ -1,12 +1,12 @@
 Returns background wallpapers.
 
 ```lua
-getWallpapers()
+getWallpapers(callback, data)
 ```
 
 ## Example
 
-*   Returns background wallpapers.
+* Returns background wallpapers.
   
   ```lua
   getWallpapers()
@@ -16,137 +16,219 @@ getWallpapers()
   
   ```js
   {
-    _ = "wallpapers",
+    ["@type"] = "wallpapers",
     wallpapers = {
       {
-        -- array of wallpapers --
-      },
-      [0] = {
-        _ = "wallpaper",
+        ["@type"] = "wallpaper",
         color = 0,
         id = 114,
         sizes = {
           {
-            _ = "photoSize",
-            height = 1280,
+            ["@type"] = "photoSize",
+            height = 248,
             photo = {
-              _ = "file",
-              id = 197,
-              is_being_downloaded = false,
-              is_being_uploaded = false,
-              local_size = 0,
-              path = "",
-              persistent_id = "DAADBQATKUjKMgAEX6hu7gUtgRNfiAMAAQI",
-              remote_size = 0,
+              ["@type"] = "file",
+              expected_size = 0,
+              id = 83,
+              ["local"] = {
+                ["@type"] = "localFile",
+                can_be_deleted = false,
+                can_be_downloaded = true,
+                downloaded_prefix_size = 0,
+                downloaded_size = 0,
+                is_downloading_active = false,
+                is_downloading_completed = false,
+                path = ""
+              },
+              remote = {
+                ["@type"] = "remoteFile",
+                id = "DAADBQATKUjKMgAECmy61kU1KXdhiAMAAQI",
+                is_uploading_active = false,
+                is_uploading_completed = true,
+                uploaded_size = 0
+              },
               size = 0
             },
-            type = "s",
-            width = 720
+            type = "m",
+            width = 139
           },
           {
-            _ = "photoSize",
-            height = 1138,
-            photo = {
-              _ = "file",
-              id = 198,
-              is_being_downloaded = false,
-              is_being_uploaded = false,
-              local_size = 0,
-              path = "",
-              persistent_id = "DAADBQATKUjKMgAEK3vreL1LR2heiAMAAQI",
-              remote_size = 0,
-              size = 0
-            },
-            type = "r",
-            width = 640
-          },
-          {
-            _ = "photoSize",
-            height = 1002,
-            photo = {
-              _ = "file",
-              id = 199,
-              is_being_downloaded = false,
-              is_being_uploaded = false,
-              local_size = 0,
-              path = "",
-              persistent_id = "DAADBQATKUjKMgAErWic3XxNSzFdiAMAAQI",
-              remote_size = 0,
-              size = 0
-            },
-            type = "q",
-            width = 564
-          },
-          {
-            _ = "photoSize",
-            height = 960,
-            photo = {
-              _ = "file",
-              id = 200,
-              is_being_downloaded = false,
-              is_being_uploaded = false,
-              local_size = 0,
-              path = "",
-              persistent_id = "DAADBQATKUjKMgAE8BAWzIff4JpiiAMAAQI",
-              remote_size = 0,
-              size = 0
-            },
-            type = "p",
-            width = 540
-          },
-          {
-            _ = "photoSize",
+            ["@type"] = "photoSize",
             height = 480,
             photo = {
-              _ = "file",
-              id = 201,
-              is_being_downloaded = false,
-              is_being_uploaded = false,
-              local_size = 0,
-              path = "",
-              persistent_id = "DAADBQATKUjKMgAEigtoqKSiJ_tgiAMAAQI",
-              remote_size = 0,
+              ["@type"] = "file",
+              expected_size = 0,
+              id = 82,
+              ["local"] = {
+                ["@type"] = "localFile",
+                can_be_deleted = false,
+                can_be_downloaded = true,
+                downloaded_prefix_size = 0,
+                downloaded_size = 0,
+                is_downloading_active = false,
+                is_downloading_completed = false,
+                path = ""
+              },
+              remote = {
+                ["@type"] = "remoteFile",
+                id = "DAADBQATKUjKMgAEigtoqKSiJ_tgiAMAAQI",
+                is_uploading_active = false,
+                is_uploading_completed = true,
+                uploaded_size = 0
+              },
               size = 0
             },
             type = "n",
             width = 270
           },
           {
-            _ = "photoSize",
-            height = 248,
+            ["@type"] = "photoSize",
+            height = 960,
             photo = {
-              _ = "file",
-              id = 202,
-              is_being_downloaded = false,
-              is_being_uploaded = false,
-              local_size = 0,
-              path = "",
-              persistent_id = "DAADBQATKUjKMgAECmy61kU1KXdhiAMAAQI",
-              remote_size = 0,
+              ["@type"] = "file",
+              expected_size = 0,
+              id = 81,
+              ["local"] = {
+                ["@type"] = "localFile",
+                can_be_deleted = false,
+                can_be_downloaded = true,
+                downloaded_prefix_size = 0,
+                downloaded_size = 0,
+                is_downloading_active = false,
+                is_downloading_completed = false,
+                path = ""
+              },
+              remote = {
+                ["@type"] = "remoteFile",
+                id = "DAADBQATKUjKMgAE8BAWzIff4JpiiAMAAQI",
+                is_uploading_active = false,
+                is_uploading_completed = true,
+                uploaded_size = 0
+              },
               size = 0
             },
-            type = "m",
-            width = 139
+            type = "p",
+            width = 540
           },
-          [0] = {
-            _ = "photoSize",
+          {
+            ["@type"] = "photoSize",
+            height = 1002,
+            photo = {
+              ["@type"] = "file",
+              expected_size = 0,
+              id = 80,
+              ["local"] = {
+                ["@type"] = "localFile",
+                can_be_deleted = false,
+                can_be_downloaded = true,
+                downloaded_prefix_size = 0,
+                downloaded_size = 0,
+                is_downloading_active = false,
+                is_downloading_completed = false,
+                path = ""
+              },
+              remote = {
+                ["@type"] = "remoteFile",
+                id = "DAADBQATKUjKMgAErWic3XxNSzFdiAMAAQI",
+                is_uploading_active = false,
+                is_uploading_completed = true,
+                uploaded_size = 0
+              },
+              size = 0
+            },
+            type = "q",
+            width = 564
+          },
+          {
+            ["@type"] = "photoSize",
+            height = 1138,
+            photo = {
+              ["@type"] = "file",
+              expected_size = 0,
+              id = 79,
+              ["local"] = {
+                ["@type"] = "localFile",
+                can_be_deleted = false,
+                can_be_downloaded = true,
+                downloaded_prefix_size = 0,
+                downloaded_size = 0,
+                is_downloading_active = false,
+                is_downloading_completed = false,
+                path = ""
+              },
+              remote = {
+                ["@type"] = "remoteFile",
+                id = "DAADBQATKUjKMgAEK3vreL1LR2heiAMAAQI",
+                is_uploading_active = false,
+                is_uploading_completed = true,
+                uploaded_size = 0
+              },
+              size = 0
+            },
+            type = "r",
+            width = 640
+          },
+          {
+            ["@type"] = "photoSize",
+            height = 1280,
+            photo = {
+              ["@type"] = "file",
+              expected_size = 0,
+              id = 78,
+              ["local"] = {
+                ["@type"] = "localFile",
+                can_be_deleted = false,
+                can_be_downloaded = true,
+                downloaded_prefix_size = 0,
+                downloaded_size = 0,
+                is_downloading_active = false,
+                is_downloading_completed = false,
+                path = ""
+              },
+              remote = {
+                ["@type"] = "remoteFile",
+                id = "DAADBQATKUjKMgAEX6hu7gUtgRNfiAMAAQI",
+                is_uploading_active = false,
+                is_uploading_completed = true,
+                uploaded_size = 0
+              },
+              size = 0
+            },
+            type = "s",
+            width = 720
+          },
+          {
+            ["@type"] = "photoSize",
             height = 1920,
             photo = {
-              _ = "file",
-              id = 196,
-              is_being_downloaded = false,
-              is_being_uploaded = false,
-              local_size = 0,
-              path = "",
-              persistent_id = "DAADBQATKUjKMgAE2deUSa7yZKxciAMAAQI",
-              remote_size = 0,
+              ["@type"] = "file",
+              expected_size = 0,
+              id = 77,
+              ["local"] = {
+                ["@type"] = "localFile",
+                can_be_deleted = false,
+                can_be_downloaded = true,
+                downloaded_prefix_size = 0,
+                downloaded_size = 0,
+                is_downloading_active = false,
+                is_downloading_completed = false,
+                path = ""
+              },
+              remote = {
+                ["@type"] = "remoteFile",
+                id = "DAADBQATKUjKMgAE2deUSa7yZKxciAMAAQI",
+                is_uploading_active = false,
+                is_uploading_completed = true,
+                uploaded_size = 0
+              },
               size = 0
             },
             type = "t",
             width = 1080
           }
         }
-      }
+      },
+      { ... CUT. WALLPAPERS ARRAYS ... }
     }
   }
   ```
