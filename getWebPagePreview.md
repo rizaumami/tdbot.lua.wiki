@@ -22,7 +22,7 @@ Field|Type|Description
   
   ```js
   {
-    _ = "webPage",
+    ["@type"] = "webPage",
     author = "",
     description = "The Xiaomi Mi 5X might arrive in Indonesia with stock Android and an even lower price.",
     display_url = "gsmarena.com/xiaomi_google_android_one-news-26847.php",
@@ -33,60 +33,96 @@ Field|Type|Description
     embed_width = 0,
     has_instant_view = false,
     photo = {
-      _ = "photo",
+      ["@type"] = "photo",
       has_stickers = false,
       id = "532578423356850363",
       sizes = {
         {
-          _ = "photoSize",
+          ["@type"] = "photoSize",
+          height = 39,
+          photo = {
+            ["@type"] = "file",
+            expected_size = 985,
+            id = 5,
+            ["local"] = {
+              ["@type"] = "localFile",
+              can_be_deleted = false,
+              can_be_downloaded = true,
+              downloaded_prefix_size = 0,
+              downloaded_size = 0,
+              is_downloading_active = false,
+              is_downloading_completed = false,
+              path = ""
+            },
+            remote = {
+              ["@type"] = "remoteFile",
+              id = "AgADBAADuwABORtBGWQHWX7k-QNYAmSnQmMwAASpmNv3MtzPUDW3AAIC",
+              is_uploading_active = false,
+              is_uploading_completed = true,
+              uploaded_size = 985
+            },
+            size = 985
+          },
+          type = "s",
+          width = 90
+        },
+        {
+          ["@type"] = "photoSize",
           height = 138,
           photo = {
-            _ = "file",
-            id = 23,
-            is_being_downloaded = false,
-            is_being_uploaded = false,
-            local_size = 0,
-            path = "",
-            persistent_id = "AgADBAADuwABORtBGWQH9-dDCwWpSZGnQmMwAARvg5okahhtwza3AAIC",
-            remote_size = 10941,
+            ["@type"] = "file",
+            expected_size = 10941,
+            id = 6,
+            ["local"] = {
+              ["@type"] = "localFile",
+              can_be_deleted = false,
+              can_be_downloaded = true,
+              downloaded_prefix_size = 0,
+              downloaded_size = 0,
+              is_downloading_active = false,
+              is_downloading_completed = false,
+              path = ""
+            },
+            remote = {
+              ["@type"] = "remoteFile",
+              id = "AgADBAADuwABORtBGWQHWX7k-QNYAmSnQmMwAARvg5okahhtwza3AAIC",
+              is_uploading_active = false,
+              is_uploading_completed = true,
+              uploaded_size = 10941
+            },
             size = 10941
           },
           type = "m",
           width = 320
         },
         {
-          _ = "photoSize",
+          ["@type"] = "photoSize",
           height = 314,
           photo = {
-            _ = "file",
-            id = 24,
-            is_being_downloaded = false,
-            is_being_uploaded = false,
-            local_size = 0,
-            path = "",
-            persistent_id = "AgADBAADuwABORtBGWQH9-dDCwWpSZGnQmMwAAQfxj5nYRuW7Te3AAIC",
-            remote_size = 52926,
+            ["@type"] = "file",
+            expected_size = 52926,
+            id = 7,
+            ["local"] = {
+              ["@type"] = "localFile",
+              can_be_deleted = false,
+              can_be_downloaded = true,
+              downloaded_prefix_size = 0,
+              downloaded_size = 0,
+              is_downloading_active = false,
+              is_downloading_completed = false,
+              path = ""
+            },
+            remote = {
+              ["@type"] = "remoteFile",
+              id = "AgADBAADuwABORtBGWQHWX7k-QNYAmSnQmMwAAQfxj5nYRuW7Te3AAIC",
+              is_uploading_active = false,
+              is_uploading_completed = true,
+              uploaded_size = 52926
+            },
             size = 52926
           },
           type = "x",
           width = 728
-        },
-        [0] = {
-          _ = "photoSize",
-          height = 39,
-          photo = {
-            _ = "file",
-            id = 22,
-            is_being_downloaded = false,
-            is_being_uploaded = false,
-            local_size = 0,
-            path = "",
-            persistent_id = "AgADBAADuwABORtBGWQH9-dDCwWpSZGnQmMwAASpmNv3MtzPUDW3AAIC",
-            remote_size = 985,
-            size = 985
-          },
-          type = "s",
-          width = 90
         }
       }
     },
@@ -96,4 +132,3 @@ Field|Type|Description
     url = "http://m.gsmarena.com/xiaomi_google_android_one-news-26847.php"
   }
   ```
-  
