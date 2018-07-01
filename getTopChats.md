@@ -1,14 +1,14 @@
 Returns a list of frequently used chats.  
-Supported only if chat info database is enabled  
+Supported only if the chat info database is enabled.
 
 ```lua
-getTopChats(category, limit)
+getTopChats(category, limit, callback, data)
 ```
 
 Field|Type|Description  
 -----|----|-----------  
-`category` | TopChatCategory | Category of chats to return. `Users`, `Bots`, `Groups`, `Channels`, `InlineBots`, `Calls`
-`limit` | int32 | Maximum number of chats to be returned, at most 30    
+`category` | string | Category of chats to be returned. `Users`, `Bots`, `Groups`, `Channels`, `InlineBots`, `Calls`
+`limit` | int32 |  Maximum number of chats to be returned; up to 30.  
 
 ## Example
 
@@ -22,11 +22,11 @@ Field|Type|Description
   
   ```js
   {
-    _ = "chats",
+    ["@type"] = "chats",
     chat_ids = {
-      1234567890,
-      9876543210,
-      [0] = 272572121
+      777777777,
+      888888888,
+      999999999
     }
   }
   ```
