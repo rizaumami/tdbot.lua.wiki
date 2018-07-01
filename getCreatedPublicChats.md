@@ -1,12 +1,12 @@
-Returns list of created public chats.  
+Returns a list of public chats created by the user.
 
 ```lua
-getCreatedPublicChats()
+getCreatedPublicChats(callback, data)
 ```
 
 ## Example
   
-  * Get list of created public chats.
+* Get a list of public chats created by the user.
   
   ```lua
   getCreatedPublicChats()
@@ -15,13 +15,13 @@ getCreatedPublicChats()
   Response:
   
   ```js
-  
   {
-    _ = "chats",
+    ["@type"] = "chats",
     chat_ids = {
-      "-1001234567890",
-      "-1009876543210",
-      [0] = "-1001122334455"
+      "-1006666666666",
+      "-1007777777777",
+      "-1008888888888",
+      "-1009999999999"
     }
   }
   ```
