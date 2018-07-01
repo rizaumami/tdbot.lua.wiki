@@ -1,56 +1,59 @@
-Returns information about a message.  
+Returns information about a message.
 
 ```lua
-getMessage(chat_id, message_id)
+getMessage(chat_id, message_id, callback, data)
 ```
 
 Field|Type|Description  
 -----|----|-----------  
-`chat_id` | int53 | Identifier of the chat, message belongs to  
-`message_id` | int53 | Identifier of the message to get    
+`chat_id` | int53 | Identifier of the chat the message belongs to.
+`message_id` | int53 | Identifier of the message to get.  
 
 ## Example
 
-* Get information about message `13566476288` in chat `-1001096508210`.
+* Get information about message `13566476288` in chat `1234567890`.
   
   ```lua
-  getMessage(-13566476288, 13566476288)
+  getMessage(1234567890, 13566476288)
   ```
   
   Response:
   
   ```js
   {
-    _ = "message",
+    ["@type"] = "message",
     author_signature = "",
-    can_be_deleted_for_everyone = true,
+    can_be_deleted_for_all_users = true,
     can_be_deleted_only_for_self = false,
     can_be_edited = true,
     can_be_forwarded = true,
-    chat_id = "-1001096508210",
+    chat_id = "1234567890",
+    contains_unread_mention = false,
     content = {
-      _ = "messageText",
-      entities = {
-        [0] = {
-          _ = "textEntity",
-          length = 7,
-          offset = 0,
-          type = {
-            _ = "textEntityTypeBotCommand"
+      ["@type"] = "messageText",
+      text = {
+        ["@type"] = "formattedText",
+        entities = {
+          {
+            ["@type"] = "textEntity",
+            length = 5,
+            offset = 0,
+            type = {
+              ["@type"] = "textEntityTypeBotCommand"
+            }
           }
-        }
-      },
-      text = "/tdpang"
+        },
+        text = "/help"
+      }
     },
-    date = 1504159158,
+    date = 1530422353,
     edit_date = 0,
-    id = "13566476288",
-    is_post = false,
+    id = "16298016768",
+    is_channel_post = false,
+    is_outgoing = true,
+    media_album_id = "0",
     reply_to_message_id = 0,
-    send_state = {
-      _ = "messageIsSuccessfullySent"
-    },
-    sender_user_id = 24904272,
+    sender_user_id = 999999999,
     ttl = 0,
     ttl_expires_in = 0,
     via_bot_user_id = 0,
