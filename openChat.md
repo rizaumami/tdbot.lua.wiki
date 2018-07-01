@@ -11,7 +11,7 @@ Field|Type|Description
 
 ## Example
   
-  * Chat `1234567890` is opened by the user. 
+* Chat `1234567890` is opened by the user. 
   
   ```lua
   openChat(1234567890)
