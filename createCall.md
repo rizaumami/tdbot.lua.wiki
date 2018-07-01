@@ -17,7 +17,7 @@ Field|Type|Description
 * Call user `133780085`.
 
   ```lua
-  createCall(133780085)
+  createCall(133780085, 1, 1)
   ```
   
   Response:
