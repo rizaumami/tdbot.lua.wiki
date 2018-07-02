@@ -18,7 +18,7 @@ Field|Type|Description
   deleteMessages(1234567890, {[0] = 17, 42, 212}, 1)  
   ```
   
-  response:
+  Response:
   
   ```js
   {
