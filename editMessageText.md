@@ -2,8 +2,6 @@ Edits the text of a message (or a text of a game message).
 Non-bot users can edit messages for a limited period of time.  
 Returns the edited message after the edit is completed on the server side.
 
-//@chat_id  @message_id  @reply_markup  @input_message_content New text content of the message. Should be of type InputMessageText
-
 ```lua
 editMessageText(chat_id, message_id, text, parse_mode, disable_web_page_preview, clear_draft, reply_markup, callback, data)
 ```  
