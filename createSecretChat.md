@@ -1,7 +1,7 @@
-Returns existing chat corresponding to the known secret chat  
+Returns an existing chat corresponding to a known secret chat.
 
 ```lua
-createSecretChat(secretchat_id)
+createSecretChat(secret_chat_id, callback, data)
 ```
 
 Field|Type|Description  
@@ -10,88 +10,86 @@ Field|Type|Description
 
 ## Example
 
-Returns existing chat corresponding to `548098415` chat.  
+* Returns existing chat corresponding to `926994922` chat.  
 
-```lua
-createSecretChat(548098415)
-```
+  ```lua
+  createSecretChat(926994922)
+  ```
 
-Response:
+  Response:
 
-```js
-{
-  _ = "chat",
-  client_data = "",
-  id = "-1999451999585",
-  is_pinned = false,
-  last_read_inbox_message_id = 0,
-  last_read_outbox_message_id = 0,
-  notification_settings = {
-    _ = "notificationSettings",
-    mute_for = 0,
-    show_preview = true,
-    sound = "default"
-  },
-  order = 0,
-  photo = {
-    _ = "chatPhoto",
-    big = {
-      _ = "file",
-      id = 4,
-      is_being_downloaded = false,
-      is_being_uploaded = false,
-      local_size = 0,
-      path = "",
-      persistent_id = "AQADBQADs6cxG8uUIBYACDcdzDIABAqdBynDDuIi8zoCAAEC",
-      remote_size = 0,
-      size = 0
+  ```js
+  {
+    ["@type"] = "chat",
+    client_data = "",
+    id = "-1999073005078",
+    is_pinned = false,
+    last_read_inbox_message_id = 0,
+    last_read_outbox_message_id = 0,
+    notification_settings = {
+      ["@type"] = "notificationSettings",
+      mute_for = 0,
+      show_preview = true,
+      sound = "default"
     },
-    small = {
-      _ = "file",
-      id = 3,
-      is_being_downloaded = false,
-      is_being_uploaded = false,
-      local_size = 0,
-      path = "",
-      persistent_id = "AQADBQADs6cxG8uUIBYACDcdzDIABGyfLe1irdwv8ToCAAEC",
-      remote_size = 0,
-      size = 0
-    }
-  },
-  reply_markup_message_id = 0,
-  title = "Nyi Iteung",
-  top_message = {
-    _ = "message",
-    author_signature = "",
-    can_be_deleted_for_everyone = true,
-    can_be_deleted_only_for_self = false,
-    can_be_edited = false,
-    can_be_forwarded = false,
-    chat_id = "-1999451999585",
-    content = {
-      _ = "messageText",
-      entities = {},
-      text = "OK"
+    order = "0",
+    photo = {
+      ["@type"] = "chatPhoto",
+      big = {
+        ["@type"] = "file",
+        expected_size = 0,
+        id = 2,
+        ["local"] = {
+          ["@type"] = "localFile",
+          can_be_deleted = false,
+          can_be_downloaded = true,
+          downloaded_prefix_size = 0,
+          downloaded_size = 0,
+          is_downloading_active = false,
+          is_downloading_completed = false,
+          path = ""
+        },
+        remote = {
+          ["@type"] = "remoteFile",
+          id = "AQADBQADzacxG1ACfAEACLIXHSwABDkQ5rMLq76zojAAAgI",
+          is_uploading_active = false,
+          is_uploading_completed = true,
+          uploaded_size = 0
+        },
+        size = 0
+      },
+      small = {
+        ["@type"] = "file",
+        expected_size = 0,
+        id = 1,
+        ["local"] = {
+          ["@type"] = "localFile",
+          can_be_deleted = false,
+          can_be_downloaded = true,
+          downloaded_prefix_size = 0,
+          downloaded_size = 0,
+          is_downloading_active = false,
+          is_downloading_completed = false,
+          path = ""
+        },
+        remote = {
+          ["@type"] = "remoteFile",
+          id = "AQADBQADzacxG1ACfAEACLIXHSwABGJb2dSNxephoDAAAgI",
+          is_uploading_active = false,
+          is_uploading_completed = true,
+          uploaded_size = 0
+        },
+        size = 0
+      }
     },
-    date = 1504520669,
-    edit_date = 0,
-    id = 3145728,
-    is_post = false,
-    reply_to_message_id = 0,
-    send_state = {
-      _ = "messageIsIncoming"
+    reply_markup_message_id = 0,
+    title = "Mentari",
+    type = {
+      ["@type"] = "chatTypeSecret",
+      secret_chat_id = 926994922,
+      user_id = 133780085
     },
-    sender_user_id = 133780085,
-    ttl = 0,
-    ttl_expires_in = 0,
-    via_bot_user_id = 0,
-    views = 0
-  },
-  type = {
-    _ = "chatTypeSecret",
-    secret_chat_id = 548098415,
-    user_id = 133780085
-  },
-  unread_count = 1
-}
-```
+    unread_count = 0,
+    unread_mention_count = 0
+  }
+  ```
