@@ -12,7 +12,7 @@ Field|Type|Description
 
 ## Example
   
-  * Deletes messages `17`, `42` and `212` for all chat `1234567890` members.
+* Deletes messages `17`, `42` and `212` for all chat `1234567890` members.
   
   ```lua
   deleteMessages(1234567890, {[0] = 17, 42, 212}, 1)  
